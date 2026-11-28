@@ -1,5 +1,5 @@
 // Znovuzrození království – service worker (offline + aktualizace jen po potvrzení)
-const VERSION='0.14.0';
+const VERSION='0.14.1';
 const CACHE='znovuzrozeni-kralovstvi-'+VERSION;
 const FONTS='znovuzrozeni-kralovstvi-fonty';
 const IMGS='znovuzrozeni-kralovstvi-obrazky';

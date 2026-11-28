@@ -1,93 +1,30 @@
 {
- "version": "0.14.0",
+ "version": "0.14.1",
  "notes": [
-  "⚠️ Těžké časy: od III. kapitoly už království jen neroste – je potřeba se o něj starat.",
-  "🏚️ Údržba: každá budova nad limit stojí na konci kola 1🪙. Když nezaplatíš, budovy chátrají – ztratí úroveň a budova bez úrovní se zřítí. Limit zvedají odemčené oblasti a přestavby hradu.",
-  "🔥 Katastrofy: požár, povodeň, mor, zřícení dolu, nepokoje a krupobití. Můžeš je odvrátit – čím větší království, tím je to dražší –, jinak budovy chátrají, zaplaví se nebo zmizí.",
-  "👑 Daň koruny: po dokončení III.–X. kapitoly musíš koruně odevzdat budovu (od VI. kapitoly dvě). Jejich sláva se připíše ke slávě dynastie.",
-  "🏰 Královský hrad má 5 úrovní: přestavby stojí hodně surovin a dávají místa bez údržby, slávu každé kolo, pečeť a body dynastie. Od 2. úrovně můžeš jednou za kolo uspořádat Královské slavnosti. Hrad najdeš v Oblastech nebo klepnutím na hrad v mapě.",
-  "Údržba roste s kapitolami: od V. kapitoly stojí budova nad limit 2🪙, od IX. kapitoly 3🪙.",
-  "Rozehrané kampaně mají dvě kola na přípravu, než se začne platit údržba.",
-  "Opraveno: v řádku Další kolo už v jiných jazycích nezůstává české „a“."
+  "📚 Sbírku karet jde vynulovat tlačítkem dole v okně Sbírka. Zůstanou v ní jen karty, které máš právě na stole. Kampaň, Síň slávy ani úspěchy se nemění."
  ],
  "notes_en": [
-  "⚠️ Hard Times: from chapter III the kingdom doesn't just grow – you have to look after it.",
-  "🏚️ Upkeep: every building over the limit costs 1🪙 at the end of the round. If you can't pay, buildings decay – they lose a level, and a building with no levels collapses. Unlocked regions and castle upgrades raise the limit.",
-  "🔥 Disasters: fire, flood, plague, mine collapse, unrest and hail. You can avert them – the bigger the kingdom, the pricier it gets – otherwise buildings decay, get flooded or vanish.",
-  "👑 Crown Tax: after finishing chapters III–X you must give the crown a building (two from chapter VI). Their glory is added to your dynasty's glory.",
-  "🏰 The Royal Castle has 5 levels: rebuilds cost a lot of resources and give upkeep-free places, glory every round, a seal and dynasty points. From level 2 you can hold Royal Festivities once per round. Find the castle under Regions or by tapping it on the map.",
-  "Upkeep grows with the chapters: from chapter V a building over the limit costs 2🪙, from chapter IX 3🪙.",
-  "Ongoing campaigns get two rounds to prepare before upkeep starts.",
-  "Fixed: the Next round line no longer keeps the Czech word “a” in other languages."
+  "📚 You can reset the card collection with the button at the bottom of the Collection window. Only the cards currently on your table stay. Campaign, Hall of Fame and achievements are unchanged."
  ],
  "notes_de": [
-  "⚠️ Harte Zeiten: Ab Kapitel III wächst das Königreich nicht mehr einfach – du musst dich darum kümmern.",
-  "🏚️ Unterhalt: Jedes Gebäude über dem Limit kostet am Rundenende 1🪙. Kannst du nicht zahlen, verfallen Gebäude – sie verlieren eine Stufe, und ein Gebäude ohne Stufen stürzt ein. Freigeschaltete Regionen und Burgausbauten erhöhen das Limit.",
-  "🔥 Katastrophen: Feuer, Hochwasser, Pest, Grubeneinsturz, Unruhen und Hagel. Du kannst sie abwenden – je größer das Königreich, desto teurer –, sonst verfallen Gebäude, werden überflutet oder verschwinden.",
-  "👑 Kronsteuer: Nach den Kapiteln III–X musst du der Krone ein Gebäude abgeben (ab Kapitel VI zwei). Ihr Ruhm wird dem Ruhm deiner Dynastie gutgeschrieben.",
-  "🏰 Die Königsburg hat 5 Stufen: Ausbauten kosten viele Rohstoffe und bringen Plätze ohne Unterhalt, Ruhm jede Runde, ein Siegel und Dynastiepunkte. Ab Stufe 2 kannst du einmal pro Runde Königliche Feste veranstalten. Die Burg findest du unter Gebiete oder per Tippen auf der Karte.",
-  "Der Unterhalt steigt mit den Kapiteln: ab Kapitel V kostet ein Gebäude über dem Limit 2🪙, ab Kapitel IX 3🪙.",
-  "Laufende Kampagnen haben zwei Runden Vorbereitung, bevor der Unterhalt beginnt.",
-  "Behoben: In der Zeile Nächste Runde bleibt in anderen Sprachen kein tschechisches „a“ mehr."
+  "📚 Die Kartensammlung lässt sich mit der Taste unten im Fenster Sammlung zurücksetzen. Nur die Karten auf dem Tisch bleiben. Kampagne, Ruhmeshalle und Erfolge bleiben unverändert."
  ],
  "notes_pl": [
-  "⚠️ Ciężkie czasy: od rozdziału III królestwo już nie tylko rośnie – trzeba o nie dbać.",
-  "🏚️ Utrzymanie: każdy budynek ponad limit kosztuje na koniec rundy 1🪙. Gdy nie zapłacisz, budynki niszczeją – tracą poziom, a budynek bez poziomów się zawala. Limit podnoszą odblokowane krainy i rozbudowa zamku.",
-  "🔥 Katastrofy: pożar, powódź, zaraza, zawalenie kopalni, niepokoje i grad. Możesz je zażegnać – im większe królestwo, tym drożej – inaczej budynki niszczeją, zostają zalane albo znikają.",
-  "👑 Danina korony: po ukończeniu rozdziałów III–X musisz oddać koronie budynek (od rozdziału VI dwa). Ich chwała zasila chwałę dynastii.",
-  "🏰 Zamek królewski ma 5 poziomów: rozbudowy kosztują dużo surowców i dają miejsca bez utrzymania, chwałę co rundę, pieczęć i punkty dynastii. Od poziomu 2 możesz raz na rundę urządzić Królewskie festyny. Zamek znajdziesz w Krainach lub stukając go na mapie.",
-  "Utrzymanie rośnie z rozdziałami: od rozdziału V budynek ponad limit kosztuje 2🪙, od rozdziału IX 3🪙.",
-  "Rozpoczęte kampanie mają dwie rundy na przygotowanie, zanim zacznie się utrzymanie.",
-  "Naprawiono: w wierszu Następna runda w innych językach nie zostaje już czeskie „a”."
+  "📚 Kolekcję kart można wyzerować przyciskiem na dole okna Kolekcja. Zostają tylko karty, które masz na stole. Kampania, Galeria sław i osiągnięcia się nie zmieniają."
  ],
  "notes_fr": [
-  "⚠️ Temps difficiles : dès le chapitre III, le royaume ne fait plus que grandir – il faut s'en occuper.",
-  "🏚️ Entretien : chaque bâtiment au-delà de la limite coûte 1🪙 en fin de tour. Si tu ne paies pas, des bâtiments se délabrent – ils perdent un niveau, et un bâtiment sans niveau s'effondre. Les régions débloquées et les agrandissements du château relèvent la limite.",
-  "🔥 Catastrophes : incendie, inondation, peste, effondrement de mine, troubles et grêle. Tu peux les éviter – plus le royaume est grand, plus c'est cher – sinon des bâtiments se délabrent, sont inondés ou disparaissent.",
-  "👑 Impôt de la couronne : après les chapitres III–X, tu dois remettre un bâtiment à la couronne (deux dès le chapitre VI). Leur gloire s'ajoute à celle de ta dynastie.",
-  "🏰 Le château royal a 5 niveaux : les agrandissements coûtent cher et donnent des places sans entretien, de la gloire à chaque tour, un sceau et des points de dynastie. Dès le niveau 2, tu peux organiser des Fêtes royales une fois par tour. Le château se trouve dans Régions ou en le touchant sur la carte.",
-  "L'entretien augmente avec les chapitres : dès le chapitre V, un bâtiment au-delà de la limite coûte 2🪙, dès le chapitre IX 3🪙.",
-  "Les campagnes en cours ont deux tours de préparation avant le début de l'entretien.",
-  "Corrigé : la ligne Tour suivant ne garde plus le mot tchèque « a » dans les autres langues."
+  "📚 La collection de cartes peut être réinitialisée avec le bouton en bas de la fenêtre Collection. Seules les cartes sur la table restent. Campagne, Panthéon et succès ne changent pas."
  ],
  "notes_es": [
-  "⚠️ Tiempos difíciles: desde el capítulo III el reino ya no solo crece, hay que cuidarlo.",
-  "🏚️ Mantenimiento: cada edificio por encima del límite cuesta 1🪙 al final de la ronda. Si no pagas, los edificios se deterioran: pierden un nivel, y un edificio sin niveles se derrumba. Las regiones desbloqueadas y las reformas del castillo suben el límite.",
-  "🔥 Catástrofes: incendio, inundación, peste, derrumbe de mina, disturbios y granizo. Puedes evitarlas –cuanto mayor el reino, más caro–; si no, los edificios se deterioran, se inundan o desaparecen.",
-  "👑 Tributo de la corona: tras completar los capítulos III–X debes entregar un edificio a la corona (dos desde el capítulo VI). Su gloria se suma a la de tu dinastía.",
-  "🏰 El castillo real tiene 5 niveles: las reformas cuestan muchos recursos y dan plazas sin mantenimiento, gloria cada ronda, un sello y puntos de dinastía. Desde el nivel 2 puedes celebrar Fiestas reales una vez por ronda. El castillo está en Regiones o tocándolo en el mapa.",
-  "El mantenimiento sube con los capítulos: desde el capítulo V un edificio por encima del límite cuesta 2🪙, desde el capítulo IX 3🪙.",
-  "Las campañas en curso tienen dos rondas de preparación antes de que empiece el mantenimiento.",
-  "Corregido: la línea Siguiente ronda ya no deja la palabra checa «a» en otros idiomas."
+  "📚 La colección de cartas se puede reiniciar con el botón al final de la ventana Colección. Solo se quedan las cartas de la mesa. Campaña, Salón de la fama y logros no cambian."
  ],
  "notes_uk": [
-  "⚠️ Важкі часи: з III розділу королівство вже не лише росте – про нього треба дбати.",
-  "🏚️ Утримання: кожна будівля понад ліміт коштує наприкінці раунду 1🪙. Якщо не заплатиш, будівлі занепадають – втрачають рівень, а будівля без рівнів обвалюється. Ліміт піднімають відкриті землі й перебудови замку.",
-  "🔥 Катастрофи: пожежа, повінь, чума, обвал шахти, заворушення й градобій. Їх можна відвернути – що більше королівство, то дорожче, – інакше будівлі занепадають, їх затоплює або вони зникають.",
-  "👑 Податок корони: після III–X розділу мусиш віддати короні будівлю (з VI розділу дві). Їхня слава додається до слави династії.",
-  "🏰 Королівський замок має 5 рівнів: перебудови коштують багато ресурсів і дають місця без утримання, славу щораунду, печатку й очки династії. З 2-го рівня можна раз на раунд влаштувати Королівські свята. Замок знайдеш у Землях або дотиком на мапі.",
-  "Утримання зростає з розділами: з V розділу будівля понад ліміт коштує 2🪙, з IX розділу 3🪙.",
-  "Розпочаті кампанії мають два раунди на підготовку, перш ніж почнеться утримання.",
-  "Виправлено: у рядку Наступний раунд в інших мовах більше не лишається чеське «a»."
+  "📚 Колекцію карт можна скинути кнопкою внизу вікна Колекція. Залишаються лише карти на столі. Кампанія, Зала слави й досягнення не змінюються."
  ],
  "notes_hu": [
-  "⚠️ Nehéz idők: a III. fejezettől a királyság már nem csak nő – gondoskodni kell róla.",
-  "🏚️ Fenntartás: a limit feletti minden épület a kör végén 1🪙-ba kerül. Ha nem fizetsz, az épületek leromlanak – szintet veszítenek, a szint nélküli épület pedig összeomlik. A limitet a megnyitott vidékek és a vár bővítései emelik.",
-  "🔥 Katasztrófák: tűz, árvíz, pestis, bányaomlás, zavargások és jégeső. Elháríthatod őket – minél nagyobb a királyság, annál drágábban –, különben az épületek leromlanak, elárasztja őket a víz vagy eltűnnek.",
-  "👑 Koronaadó: a III–X. fejezet után egy épületet át kell adnod a koronának (a VI. fejezettől kettőt). Dicsőségük a dinasztiádéhoz adódik.",
-  "🏰 A királyi várnak 5 szintje van: a bővítések sok nyersanyagba kerülnek, cserébe fenntartásmentes helyet, minden körben dicsőséget, pecsétet és dinasztiapontot adnak. A 2. szinttől körönként egyszer Királyi ünnepséget rendezhetsz. A várat a Vidékek között vagy a térképen koppintva találod.",
-  "A fenntartás a fejezetekkel nő: az V. fejezettől a limit feletti épület 2🪙-ba kerül, a IX. fejezettől 3🪙-ba.",
-  "A folyamatban lévő hadjáratok két kört kapnak a felkészülésre, mielőtt elkezdődik a fenntartás.",
-  "Javítva: a Következő kör sorában más nyelveken már nem marad cseh „a”."
+  "📚 A kártyagyűjtemény a Gyűjtemény ablak alján lévő gombbal nullázható. Csak az asztalon lévő kártyák maradnak. A hadjárat, a Dicsőségcsarnok és az eredmények nem változnak."
  ],
  "notes_sv": [
-  "⚠️ Svåra tider: från kapitel III växer riket inte bara – du måste ta hand om det.",
-  "🏚️ Underhåll: varje byggnad över gränsen kostar 1🪙 i slutet av rundan. Kan du inte betala förfaller byggnader – de tappar en nivå, och en byggnad utan nivåer rasar. Upplåsta landskap och utbyggnader av borgen höjer gränsen.",
-  "🔥 Katastrofer: brand, översvämning, pest, gruvras, oroligheter och hagel. Du kan avvärja dem – ju större rike, desto dyrare – annars förfaller byggnader, översvämmas eller försvinner.",
-  "👑 Kronans skatt: efter kapitel III–X måste du lämna en byggnad till kronan (från kapitel VI två). Deras ära läggs till din dynastis ära.",
-  "🏰 Kungliga borgen har 5 nivåer: utbyggnader kostar mycket resurser och ger platser utan underhåll, ära varje runda, ett sigill och dynastipoäng. Från nivå 2 kan du hålla Kungliga festligheter en gång per runda. Borgen finns under Landskap eller genom att trycka på den på kartan.",
-  "Underhållet ökar med kapitlen: från kapitel V kostar en byggnad över gränsen 2🪙, från kapitel IX 3🪙.",
-  "Pågående kampanjer får två rundor att förbereda sig innan underhållet börjar.",
-  "Åtgärdat: raden Nästa runda behåller inte längre det tjeckiska ordet ”a” på andra språk."
+  "📚 Kortsamlingen kan nollställas med knappen längst ner i fönstret Samling. Bara korten på bordet blir kvar. Kampanj, Ärans hall och prestationer ändras inte."
  ]
 }
