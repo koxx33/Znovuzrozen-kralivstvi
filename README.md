@@ -1,4 +1,4 @@
-# 👑 Znovuzrození království v0.13.1
+# 👑 Znovuzrození království v0.14.0
 
 Komiksová legacy karetní hra v jednom HTML souboru. Obnov zchudlé království,
 vylepšuj kreslené karty, lep trvalé pečetě, plň deset kapitol kampaně a vyhraj Válku o korunu.
@@ -28,8 +28,15 @@ Nainstalovaná hra novou verzi sama najde, ukáže co je nového a nainstaluje j
 Kreslené obrázky karet, událostí, ikony a mapa jsou ve složce `obrazky/` (WebP), která se nahrává **jen jednou**
 a do dalších verzí se už nepřidává. Když složka chybí, hra kreslí obrázky jako dřív.
 
-## Novinky ve verzi 0.13.1
-- 🏛️ Trvalé karty vypadají jako ostatní karty: stuha s názvem, okénko s kreslenou ilustrací a stejně vysoké dlaždice. Získané trvalé karty mají zlatou stuhu.
+## Novinky ve verzi 0.14.0
+- ⚠️ Těžké časy: od III. kapitoly už království jen neroste – je potřeba se o něj starat.
+- 🏚️ Údržba: každá budova nad limit stojí na konci kola 1🪙. Když nezaplatíš, budovy chátrají – ztratí úroveň a budova bez úrovní se zřítí. Limit zvedají odemčené oblasti a přestavby hradu.
+- 🔥 Katastrofy: požár, povodeň, mor, zřícení dolu, nepokoje a krupobití. Můžeš je odvrátit – čím větší království, tím je to dražší –, jinak budovy chátrají, zaplaví se nebo zmizí.
+- 👑 Daň koruny: po dokončení III.–X. kapitoly musíš koruně odevzdat budovu (od VI. kapitoly dvě). Jejich sláva se připíše ke slávě dynastie.
+- 🏰 Královský hrad má 5 úrovní: přestavby stojí hodně surovin a dávají místa bez údržby, slávu každé kolo, pečeť a body dynastie. Od 2. úrovně můžeš jednou za kolo uspořádat Královské slavnosti. Hrad najdeš v Oblastech nebo klepnutím na hrad v mapě.
+- Údržba roste s kapitolami: od V. kapitoly stojí budova nad limit 2🪙, od IX. kapitoly 3🪙.
+- Rozehrané kampaně mají dvě kola na přípravu, než se začne platit údržba.
+- Opraveno: v řádku Další kolo už v jiných jazycích nezůstává české „a“.
 
 ## Soubory
 | Soubor | K čemu je |
