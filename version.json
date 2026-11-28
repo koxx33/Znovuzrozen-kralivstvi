@@ -1,30 +1,66 @@
 {
- "version": "0.12.7",
+ "version": "0.13.0",
  "notes": [
-  "🏅 Hranice úspěchů doladěné podle zkušebních her: Hvězda dne teď chce 90 bodů v denní výzvě, nový Rychlý triumf 120 bodů v rychlé hře. Už získané úspěchy zůstávají."
+  "❄️ Nové rozšíření Sever: Sněžné hory a zima. Přidáš ho v Menu mezi rozšířeními.",
+  "12 nových karet: Lovci kožešin, Horský klášter, Sněžný průsmyk, Ledové jezero, Psí spřežení, Zimní tržiště, Vlci, Yeti, Mamut, krize Lavina, Polární záře a boss Ledový obr.",
+  "Zima přichází každé 4. kolo: pole a pastviny rodí jen polovinu zlata, lovci kožešin, klášter, saně a zimní trh naopak dávají víc. Kartu ovlivněnou zimou poznáš podle ❄️.",
+  "Na mapě se zvedne mlha nad Severem a karty Severu mají své místo v horách. V zimě mapu zasype sníh.",
+  "Dvě nové události: Sněhová vánice a Vlčí stopy. Sever se může objevit i v rychlé hře a denní výzvě."
  ],
  "notes_en": [
-  "🏅 Achievement thresholds tuned by test games: Star of the Day now needs 90 points in the Daily Challenge, the new Quick Triumph needs 120 points in a Quick Game. Achievements you already earned stay."
+  "❄️ New expansion North: Snowy Mountains and winter. Add it in the Menu among expansions.",
+  "12 new cards: Hunter's Hut, Mountain Monastery, Snowy Pass, Frozen Lake, Dog Sled, Winter Market, Wolves, Yeti, Mammoth, the Avalanche crisis, Northern Lights and the boss Frost Giant.",
+  "Winter comes every 4th round: fields and pastures yield only half the gold, while fur hunters, the monastery, sleds and the winter market give more. Cards affected by winter show ❄️.",
+  "The fog over the North lifts on the map and North cards get their place in the mountains. In winter, snow covers the map.",
+  "Two new events: Blizzard and Wolf Tracks. The North can also appear in Quick Game and the Daily Challenge."
  ],
  "notes_de": [
-  "🏅 Erfolgsgrenzen nach Testspielen angepasst: Star des Tages braucht jetzt 90 Punkte in der Täglichen Herausforderung, der neue Schnelle Triumph 120 Punkte im Schnellen Spiel. Bereits errungene Erfolge bleiben."
+  "❄️ Neue Erweiterung Norden: Schneeberge und Winter. Füge sie im Menü bei den Erweiterungen hinzu.",
+  "12 neue Karten: Jägerhütte, Bergkloster, Schneepass, Eissee, Hundeschlitten, Wintermarkt, Wölfe, Yeti, Mammut, die Krise Lawine, Polarlicht und der Boss Frostriese.",
+  "Jede 4. Runde ist Winter: Felder und Weiden bringen nur das halbe Gold, Pelzjäger, Kloster, Schlitten und Wintermarkt geben dafür mehr. Vom Winter betroffene Karten zeigen ❄️.",
+  "Auf der Karte lichtet sich der Nebel über dem Norden und die Karten des Nordens bekommen ihren Platz in den Bergen. Im Winter liegt Schnee auf der Karte.",
+  "Zwei neue Ereignisse: Schneesturm und Wolfsspuren. Der Norden kann auch im Schnellen Spiel und in der Täglichen Herausforderung vorkommen."
  ],
  "notes_pl": [
-  "🏅 Progi osiągnięć dostrojone na podstawie gier testowych: Gwiazda dnia wymaga teraz 90 punktów w wyzwaniu dnia, nowy Szybki triumf 120 punktów w szybkiej grze. Zdobyte osiągnięcia zostają."
+  "❄️ Nowy dodatek Północ: Śnieżne góry i zima. Dodasz go w Menu wśród dodatków.",
+  "12 nowych kart: Chata myśliwska, Górski klasztor, Śnieżna przełęcz, Lodowe jezioro, Psi zaprzęg, Zimowy targ, Wilki, Yeti, Mamut, kryzys Lawina, Zorza polarna i boss Lodowy olbrzym.",
+  "Co 4. rundę przychodzi zima: pola i pastwiska dają tylko połowę złota, za to łowcy futer, klasztor, sanie i zimowy targ dają więcej. Karty objęte zimą mają ❄️.",
+  "Na mapie opada mgła nad Północą, a karty Północy mają swoje miejsce w górach. Zimą mapę pokrywa śnieg.",
+  "Dwa nowe wydarzenia: Śnieżyca i Wilcze ślady. Północ może pojawić się też w szybkiej grze i wyzwaniu dnia."
  ],
  "notes_fr": [
-  "🏅 Seuils des succès ajustés grâce à des parties de test : Étoile du jour demande désormais 90 points au défi du jour, le nouveau Triomphe éclair 120 points en partie rapide. Les succès déjà obtenus restent."
+  "❄️ Nouvelle extension Nord : montagnes enneigées et hiver. Ajoute-la dans le Menu parmi les extensions.",
+  "12 nouvelles cartes : Cabane de chasseur, Monastère de montagne, Col enneigé, Lac gelé, Traîneau à chiens, Marché d'hiver, Loups, Yéti, Mammouth, la crise Avalanche, Aurore boréale et le boss Géant de glace.",
+  "L'hiver arrive tous les 4 tours : champs et pâturages ne rapportent que la moitié de l'or, tandis que chasseurs de fourrures, monastère, traîneaux et marché d'hiver donnent plus. Les cartes touchées par l'hiver affichent ❄️.",
+  "Sur la carte, le brouillard se lève au-dessus du Nord et ses cartes prennent place dans les montagnes. En hiver, la neige recouvre la carte.",
+  "Deux nouveaux événements : Blizzard et Traces de loups. Le Nord peut aussi apparaître en partie rapide et au défi du jour."
  ],
  "notes_es": [
-  "🏅 Umbrales de logros ajustados con partidas de prueba: Estrella del día pide ahora 90 puntos en el desafío diario y el nuevo Triunfo rápido 120 puntos en una partida rápida. Los logros ya conseguidos se mantienen."
+  "❄️ Nueva expansión Norte: montañas nevadas e invierno. Añádela en el Menú entre las expansiones.",
+  "12 cartas nuevas: Cabaña de cazador, Monasterio de montaña, Paso nevado, Lago helado, Trineo de perros, Mercado de invierno, Lobos, Yeti, Mamut, la crisis Avalancha, Aurora boreal y el jefe Gigante de hielo.",
+  "Cada 4 rondas llega el invierno: campos y pastos dan solo la mitad del oro, mientras que cazadores de pieles, monasterio, trineos y mercado de invierno dan más. Las cartas afectadas por el invierno muestran ❄️.",
+  "En el mapa se levanta la niebla sobre el Norte y sus cartas tienen su sitio en las montañas. En invierno la nieve cubre el mapa.",
+  "Dos eventos nuevos: Ventisca y Huellas de lobo. El Norte también puede aparecer en la partida rápida y el desafío diario."
  ],
  "notes_uk": [
-  "🏅 Пороги досягнень налаштовано за тестовими іграми: Зірка дня тепер потребує 90 очок у щоденному виклику, новий Швидкий тріумф – 120 очок у швидкій грі. Здобуті досягнення залишаються."
+  "❄️ Нове розширення Північ: сніжні гори й зима. Додай його в Меню серед розширень.",
+  "12 нових карт: Мисливська хатина, Гірський монастир, Сніжний перевал, Крижане озеро, Собача упряжка, Зимовий ярмарок, Вовки, Єті, Мамонт, криза Лавина, Полярне сяйво і бос Крижаний велетень.",
+  "Кожного 4-го раунду приходить зима: поля й пасовища дають лише половину золота, зате мисливці на хутро, монастир, сани й зимовий ярмарок дають більше. Карти, на які діє зима, мають ❄️.",
+  "На мапі розходиться туман над Північчю, а карти Півночі мають своє місце в горах. Взимку мапу вкриває сніг.",
+  "Дві нові події: Хуртовина й Вовчі сліди. Північ може з'явитися і в швидкій грі та щоденному виклику."
  ],
  "notes_hu": [
-  "🏅 Az eredmények határait tesztjátékok alapján hangoltuk: A nap csillagához most 90 pont kell a napi kihívásban, az új Gyors diadalhoz 120 pont egy gyors játékban. A már megszerzett eredmények megmaradnak."
+  "❄️ Új kiegészítő, az Észak: havas hegyek és tél. A Menüben adhatod hozzá a kiegészítők között.",
+  "12 új kártya: Vadászkunyhó, Hegyi kolostor, Havas hágó, Jeges tó, Kutyaszán, Téli vásár, Farkasok, Jeti, Mamut, a Lavina válság, Sarki fény és a Jégóriás főellenség.",
+  "Minden 4. körben tél van: a mezők és legelők csak fele annyi aranyat adnak, a szőrmevadászok, a kolostor, a szánok és a téli vásár viszont többet. A téltől érintett kártyákon ❄️ látható.",
+  "A térképen felszáll a köd az Észak fölött, és az északi kártyák helyet kapnak a hegyekben. Télen hó borítja a térképet.",
+  "Két új esemény: Hóvihar és Farkasnyomok. Az Észak a gyors játékban és a napi kihívásban is megjelenhet."
  ],
  "notes_sv": [
-  "🏅 Gränserna för prestationer justerade efter testspel: Dagens stjärna kräver nu 90 poäng i dagliga utmaningen, nya Snabb triumf 120 poäng i ett snabbspel. Prestationer du redan fått finns kvar."
+  "❄️ Ny expansion Norden: snöberg och vinter. Lägg till den i Menyn bland expansionerna.",
+  "12 nya kort: Jaktstuga, Bergskloster, Snöpasset, Isjön, Hundspann, Vintermarknad, Vargar, Yeti, Mammut, krisen Lavin, Norrsken och bossen Frostjätten.",
+  "Var 4:e runda är det vinter: fält och betesmarker ger bara halva guldet, medan pälsjägare, klostret, slädarna och vintermarknaden ger mer. Kort som påverkas av vintern visar ❄️.",
+  "På kartan lättar dimman över Norden och Nordens kort får sin plats i bergen. På vintern täcker snön kartan.",
+  "Två nya händelser: Snöstorm och Vargspår. Norden kan också dyka upp i snabbspel och dagliga utmaningen."
  ]
 }
