@@ -1,66 +1,39 @@
 {
- "version": "0.16.2",
+ "version": "0.16.3",
  "notes": [
-  "🏚️ Volná hra – přebujelá správa: údržba každých 15 budov nad volná místa zdraží o +1🪙.",
-  "🏪 Nasycený trh: stejná směna (huť, tržiště, pašeráci…) funguje nejvýš 3× za kolo.",
-  "🔄 Když se balíček znovu míchá, karty, které máš na stole už 3×, se do něj nevrátí. Míchají se i balíčky přidané během hry.",
-  "🏆 Nové skóre: kola ×25 + věky ×100 + sláva ÷ 5 + daň věků + nepřátelé ×2 – víc váží, jak dlouho říše vydrží.",
-  "🏷️ Ve volné hře přibude nejvýš 1 nová pečeť za kolo."
+  "📂 Volnou hru jde nahrát ze souboru – v okně Volná hra (Nahrát ze souboru) nebo přes Importovat v kampani. Kampaň zůstane nedotčená.",
+  "⚔️ Žold: když na údržbu nestačí zlato, chybějící část doplní síla, která by jinak propadla (3⚔️ = 1🪙). Platí v kampani i ve volné hře."
  ],
  "notes_en": [
-  "🏚️ Free play – bloated administration: every 15 buildings above the free places make upkeep +1🪙 dearer.",
-  "🏪 Saturated market: the same trade (stonecutters, market, smugglers…) works at most 3× per round.",
-  "🔄 When the deck is reshuffled, cards you already have 3× on the table don't come back. Packs added during the game are shuffled in too.",
-  "🏆 New score: rounds ×25 + ages ×100 + glory ÷ 5 + age taxes + enemies ×2 – how long the kingdom lasts matters more.",
-  "🏷️ In free play you get at most 1 new seal per round."
+  "📂 Free play can be loaded from a file – in the Free play window (Load from file) or via Import in the campaign. The campaign stays untouched.",
+  "⚔️ Soldiers' pay: when gold isn't enough for upkeep, strength that would go to waste covers the rest (3⚔️ = 1🪙). Works in the campaign and in free play."
  ],
  "notes_de": [
-  "🏚️ Freies Spiel – aufgeblähte Verwaltung: Alle 15 Gebäude über den freien Plätzen wird der Unterhalt um +1🪙 teurer.",
-  "🏪 Gesättigter Markt: Derselbe Tausch (Steinmetz, Markt, Schmuggler…) funktioniert höchstens 3× pro Runde.",
-  "🔄 Beim Neumischen kommen Karten, die du schon 3× auf dem Tisch hast, nicht zurück. Während des Spiels hinzugefügte Pakete werden mitgemischt.",
-  "🏆 Neue Wertung: Runden ×25 + Zeitalter ×100 + Ruhm ÷ 5 + Steuern + Feinde ×2 – die Dauer des Reichs zählt mehr.",
-  "🏷️ Im freien Spiel gibt es höchstens 1 neues Siegel pro Runde."
+  "📂 Freies Spiel lässt sich aus einer Datei laden – im Fenster Freies Spiel (Aus Datei laden) oder über Importieren in der Kampagne. Die Kampagne bleibt unberührt.",
+  "⚔️ Sold: Reicht das Gold nicht für den Unterhalt, deckt Stärke, die sonst verfallen würde, den Rest (3⚔️ = 1🪙). Gilt in Kampagne und freiem Spiel."
  ],
  "notes_pl": [
-  "🏚️ Wolna gra – rozdęta administracja: co 15 budynków ponad wolne miejsca utrzymanie drożeje o +1🪙.",
-  "🏪 Nasycony rynek: ta sama wymiana (kamieniarz, targ, przemytnicy…) działa najwyżej 3× na rundę.",
-  "🔄 Przy tasowaniu talii karty, które masz na stole już 3×, nie wracają. Pakiety dodane w trakcie gry też są wtasowane.",
-  "🏆 Nowy wynik: rundy ×25 + epoki ×100 + chwała ÷ 5 + daniny + wrogowie ×2 – bardziej liczy się, jak długo trwa królestwo.",
-  "🏷️ W wolnej grze dostaniesz najwyżej 1 nową pieczęć na rundę."
+  "📂 Wolną grę można wczytać z pliku – w oknie Wolna gra (Wczytaj z pliku) albo przez Import w kampanii. Kampania pozostaje nietknięta.",
+  "⚔️ Żołd: gdy złota nie starcza na utrzymanie, resztę pokryje siła, która i tak by przepadła (3⚔️ = 1🪙). Działa w kampanii i w wolnej grze."
  ],
  "notes_fr": [
-  "🏚️ Partie libre – administration pléthorique : tous les 15 bâtiments au-delà des places gratuites, l'entretien coûte +1🪙.",
-  "🏪 Marché saturé : le même échange (tailleurs, marché, contrebandiers…) fonctionne au plus 3× par manche.",
-  "🔄 Au remélange, les cartes que tu as déjà 3× sur la table ne reviennent pas. Les paquets ajoutés en cours de partie sont aussi mélangés.",
-  "🏆 Nouveau score : manches ×25 + âges ×100 + gloire ÷ 5 + impôts + ennemis ×2 – la durée du royaume compte davantage.",
-  "🏷️ En partie libre, au plus 1 nouveau sceau par manche."
+  "📂 La partie libre peut être chargée depuis un fichier – dans la fenêtre Partie libre (Charger depuis un fichier) ou via Importer dans la campagne. La campagne reste intacte.",
+  "⚔️ Solde : si l'or ne suffit pas pour l'entretien, la force qui serait perdue couvre le reste (3⚔️ = 1🪙). Valable en campagne et en partie libre."
  ],
  "notes_es": [
-  "🏚️ Juego libre – administración hinchada: cada 15 edificios por encima de las plazas libres el mantenimiento sube +1🪙.",
-  "🏪 Mercado saturado: el mismo intercambio (canteros, mercado, contrabandistas…) funciona como mucho 3× por ronda.",
-  "🔄 Al volver a barajar, las cartas que ya tienes 3× en la mesa no vuelven. Los paquetes añadidos durante la partida también entran.",
-  "🏆 Nueva puntuación: rondas ×25 + eras ×100 + gloria ÷ 5 + tributos + enemigos ×2: cuenta más cuánto dura el reino.",
-  "🏷️ En juego libre consigues como mucho 1 sello nuevo por ronda."
+  "📂 El juego libre se puede cargar desde un archivo: en la ventana Juego libre (Cargar desde archivo) o con Importar en la campaña. La campaña queda intacta.",
+  "⚔️ Soldada: si el oro no alcanza para el mantenimiento, la fuerza que se perdería cubre el resto (3⚔️ = 1🪙). Vale en la campaña y en el juego libre."
  ],
  "notes_uk": [
-  "🏚️ Вільна гра – роздута адміністрація: кожні 15 будівель понад вільні місця здорожують утримання на +1🪙.",
-  "🏪 Насичений ринок: той самий обмін (каменярі, ринок, контрабандисти…) працює щонайбільше 3× за раунд.",
-  "🔄 Під час тасування карти, які вже маєш на столі 3×, не повертаються. Набори, додані під час гри, теж замішуються.",
-  "🏆 Нові очки: раунди ×25 + епохи ×100 + слава ÷ 5 + податки + вороги ×2 – важливіше, як довго протримається королівство.",
-  "🏷️ У вільній грі щонайбільше 1 нова печатка за раунд."
+  "📂 Вільну гру можна завантажити з файлу – у вікні Вільна гра (Завантажити з файлу) або через Імпорт у кампанії. Кампанія залишається недоторканою.",
+  "⚔️ Платня: коли золота на утримання не вистачає, решту покриє сила, яка інакше пропала б (3⚔️ = 1🪙). Діє в кампанії й у вільній грі."
  ],
  "notes_hu": [
-  "🏚️ Szabad játék – felduzzadt hivatal: a szabad helyek feletti minden 15 épület +1🪙-nal drágítja a fenntartást.",
-  "🏪 Telített piac: ugyanaz a csere (kőfaragók, piac, csempészek…) körönként legfeljebb 3× működik.",
-  "🔄 Újrakeveréskor nem kerülnek vissza azok a kártyák, amelyekből már 3 van az asztalon. A játék közben hozzáadott csomagok is bekeverednek.",
-  "🏆 Új pontozás: körök ×25 + korok ×100 + dicsőség ÷ 5 + adók + ellenségek ×2 – jobban számít, meddig tart ki a királyság.",
-  "🏷️ Szabad játékban körönként legfeljebb 1 új pecsét jár."
+  "📂 A szabad játék fájlból is betölthető – a Szabad játék ablakban (Betöltés fájlból) vagy a hadjárat Importálás gombjával. A hadjárat érintetlen marad.",
+  "⚔️ Zsold: ha az arany nem elég a fenntartásra, a maradékot az egyébként elvesző erő pótolja (3⚔️ = 1🪙). Hadjáratban és szabad játékban is."
  ],
  "notes_sv": [
-  "🏚️ Fritt spel – uppsvälld förvaltning: var 15:e byggnad över de fria platserna gör underhållet +1🪙 dyrare.",
-  "🏪 Mättad marknad: samma byte (stenhuggare, marknad, smugglare…) fungerar högst 3× per omgång.",
-  "🔄 Vid omblandning kommer kort du redan har 3× på bordet inte tillbaka. Paket som lagts till under spelet blandas också in.",
-  "🏆 Ny poängräkning: omgångar ×25 + epoker ×100 + ära ÷ 5 + skatter + fiender ×2 – hur länge riket håller väger tyngre.",
-  "🏷️ I fritt spel får du högst 1 nytt sigill per omgång."
+  "📂 Fritt spel kan läsas in från fil – i fönstret Fritt spel (Läs in från fil) eller via Importera i kampanjen. Kampanjen förblir orörd.",
+  "⚔️ Sold: räcker inte guldet till underhållet täcker styrka som annars går förlorad resten (3⚔️ = 1🪙). Gäller i kampanjen och i fritt spel."
  ]
 }
