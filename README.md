@@ -1,4 +1,4 @@
-# 👑 Znovuzrození království v0.15.0
+# 👑 Znovuzrození království v0.16.0
 
 Komiksová legacy karetní hra v jednom HTML souboru. Obnov zchudlé království,
 vylepšuj kreslené karty, lep trvalé pečetě, plň deset kapitol kampaně a vyhraj Válku o korunu.
@@ -28,12 +28,12 @@ Nainstalovaná hra novou verzi sama najde, ukáže co je nového a nainstaluje j
 Kreslené obrázky karet, událostí, ikony a mapa jsou ve složce `obrazky/` (WebP), která se nahrává **jen jednou**
 a do dalších verzí se už nepřidává. Když složka chybí, hra kreslí obrázky jako dřív.
 
-## Novinky ve verzi 0.15.0
-- 📦 Nové okno Balíčky karet (v Menu). U každého balíku vidíš, kolik karet ještě čeká v balíčku a kdy ho kampaň přidá sama.
-- 📜 Balíky se přidávají samy po kapitolách: I Cech obchodníků, II Královské události, III Temné hvozdy, IV Magie a záhady, V Vojsko, VI Hrdinové, VII Události, VIII Stavby, IX Nepřátelé. Přístav, Sever a Relikvie jsou volitelné.
-- ⚖️ Sláva, poražení a pečetě se počítají jen od začátku kapitoly a každá kapitola trvá aspoň 2 kola – už se nesplní několik kapitol naráz.
-- ⚔️ Když kapitola chce poražené nepřátele a na stole žádný není, na začátku kola jeden přijde.
-- 🏛️ Úspěch Strážce trůnu ukazuje, kde se berou trvalé karty.
+## Novinky ve verzi 0.16.0
+- 🏰 Nový režim Volná hra – nekonečná říše bez kapitol. Najdeš ji v hlavním menu.
+- ⚙️ Před startem si nastavíš balíčky (všech 12), těžké časy (Mírné, Normální, Kruté, Zkáza), Automu a začátek.
+- 🌅 Každých 10 kol nový věk: dražší údržba, častější katastrofy, povinná daň věku a výběr ze 3 darů.
+- 💥 Říše padne po 3 kolech nezaplacené údržby nebo když nezbude žádná budova. Kdykoli můžeš abdikovat a spočítat body.
+- 💾 Volnou hru jde odložit a vrátit se ke kampani. Výsledky má vlastní záložku v Síni slávy a 5 vlastních úspěchů.
 
 ## Soubory
 | Soubor | K čemu je |
