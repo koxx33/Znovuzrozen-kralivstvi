@@ -1,66 +1,39 @@
 {
- "version": "0.16.0",
+ "version": "0.16.1",
  "notes": [
-  "🏰 Nový režim Volná hra – nekonečná říše bez kapitol. Najdeš ji v hlavním menu.",
-  "⚙️ Před startem si nastavíš balíčky (všech 12), těžké časy (Mírné, Normální, Kruté, Zkáza), Automu a začátek.",
-  "🌅 Každých 10 kol nový věk: dražší údržba, častější katastrofy, povinná daň věku a výběr ze 3 darů.",
-  "💥 Říše padne po 3 kolech nezaplacené údržby nebo když nezbude žádná budova. Kdykoli můžeš abdikovat a spočítat body.",
-  "💾 Volnou hru jde odložit a vrátit se ke kampani. Výsledky má vlastní záložku v Síni slávy a 5 vlastních úspěchů."
+  "💾 Volnou hru jde exportovat do souboru (okno Kampaň → Exportovat hru).",
+  "📊 Hra si každé kolo tiše zapíše statistiku (sláva, suroviny, budovy, údržba, kapitola). Jede s exportem a pomůže vyladit obtížnost."
  ],
  "notes_en": [
-  "🏰 New Free play mode – an endless kingdom without chapters. You'll find it in the main menu.",
-  "⚙️ Before the start you set the packs (all 12), the hard times (Mild, Normal, Cruel, Doom), the Automa and how you start.",
-  "🌅 A new age every 10 rounds: more expensive upkeep, more frequent catastrophes, a mandatory age tax and a choice of 3 gifts.",
-  "💥 The kingdom falls after 3 rounds of unpaid upkeep or when no building is left. You can abdicate at any time and count your points.",
-  "💾 Free play can be set aside to go back to the campaign. Results have their own tab in the Hall of Fame and 5 achievements of their own."
+  "💾 Free play can be exported to a file (Campaign window → Export the game).",
+  "📊 Every round the game quietly records statistics (glory, resources, buildings, upkeep, chapter). They travel with the export and help tune the difficulty."
  ],
  "notes_de": [
-  "🏰 Neuer Modus Freies Spiel – ein endloses Reich ohne Kapitel. Du findest ihn im Hauptmenü.",
-  "⚙️ Vor dem Start stellst du Pakete (alle 12), harte Zeiten (Mild, Normal, Grausam, Verderben), die Automa und den Start ein.",
-  "🌅 Alle 10 Runden ein neues Zeitalter: teurerer Unterhalt, häufigere Katastrophen, Pflichtsteuer und Wahl aus 3 Geschenken.",
-  "💥 Das Reich fällt nach 3 Runden unbezahlten Unterhalts oder wenn kein Gebäude bleibt. Du kannst jederzeit abdanken und Punkte zählen.",
-  "💾 Das freie Spiel lässt sich beiseitelegen, um zur Kampagne zurückzukehren. Ergebnisse haben einen eigenen Tab in der Ruhmeshalle und 5 eigene Erfolge."
+  "💾 Das freie Spiel lässt sich in eine Datei exportieren (Fenster Kampagne → Spiel exportieren).",
+  "📊 Jede Runde zeichnet das Spiel still Statistiken auf (Ruhm, Rohstoffe, Gebäude, Unterhalt, Kapitel). Sie reisen mit dem Export und helfen, die Schwierigkeit abzustimmen."
  ],
  "notes_pl": [
-  "🏰 Nowy tryb Wolna gra – nieskończone królestwo bez rozdziałów. Znajdziesz go w menu głównym.",
-  "⚙️ Przed startem ustawiasz pakiety (wszystkie 12), ciężkie czasy (Łagodne, Normalne, Okrutne, Zagłada), Automę i początek.",
-  "🌅 Co 10 rund nowa epoka: droższe utrzymanie, częstsze katastrofy, obowiązkowa danina i wybór z 3 darów.",
-  "💥 Królestwo upada po 3 rundach niezapłaconego utrzymania albo gdy nie zostanie żaden budynek. W każdej chwili możesz abdykować i policzyć punkty.",
-  "💾 Wolną grę można odłożyć i wrócić do kampanii. Wyniki mają własną zakładkę w Galerii sław i 5 własnych osiągnięć."
+  "💾 Wolną grę można wyeksportować do pliku (okno Kampania → Eksportuj grę).",
+  "📊 Co rundę gra po cichu zapisuje statystyki (chwała, surowce, budynki, utrzymanie, rozdział). Trafiają do eksportu i pomagają dostroić trudność."
  ],
  "notes_fr": [
-  "🏰 Nouveau mode Partie libre – un royaume sans fin et sans chapitres. Tu le trouveras dans le menu principal.",
-  "⚙️ Avant de commencer, tu règles les paquets (les 12), les temps difficiles (Doux, Normal, Cruels, Ruine), l'Automa et le départ.",
-  "🌅 Un nouvel âge toutes les 10 manches : entretien plus cher, catastrophes plus fréquentes, impôt obligatoire et choix entre 3 dons.",
-  "💥 Le royaume tombe après 3 manches d'entretien impayé ou quand il ne reste aucun bâtiment. Tu peux abdiquer à tout moment et compter tes points.",
-  "💾 La partie libre peut être mise de côté pour revenir à la campagne. Les résultats ont leur onglet dans le Panthéon et 5 succès à eux."
+  "💾 La partie libre peut être exportée dans un fichier (fenêtre Campagne → Exporter la partie).",
+  "📊 À chaque manche, le jeu enregistre discrètement des statistiques (gloire, ressources, bâtiments, entretien, chapitre). Elles partent avec l'export et aident à régler la difficulté."
  ],
  "notes_es": [
-  "🏰 Nuevo modo Juego libre: un reino sin fin y sin capítulos. Lo encontrarás en el menú principal.",
-  "⚙️ Antes de empezar ajustas los paquetes (los 12), los tiempos difíciles (Suaves, Normales, Crueles, Perdición), la Automa y el inicio.",
-  "🌅 Cada 10 rondas una nueva era: mantenimiento más caro, catástrofes más frecuentes, tributo obligatorio y elección entre 3 regalos.",
-  "💥 El reino cae tras 3 rondas sin pagar el mantenimiento o cuando no queda ningún edificio. Puedes abdicar en cualquier momento y contar los puntos.",
-  "💾 El juego libre se puede guardar para volver a la campaña. Los resultados tienen su pestaña en el Salón de la fama y 5 logros propios."
+  "💾 El juego libre se puede exportar a un archivo (ventana Campaña → Exportar la partida).",
+  "📊 Cada ronda el juego guarda en silencio estadísticas (gloria, recursos, edificios, mantenimiento, capítulo). Van con la exportación y ayudan a ajustar la dificultad."
  ],
  "notes_uk": [
-  "🏰 Новий режим Вільна гра – нескінченне королівство без розділів. Знайдеш його в головному меню.",
-  "⚙️ Перед початком налаштовуєш набори (усі 12), тяжкі часи (М'які, Звичайні, Жорстокі, Загибель), Автому і початок.",
-  "🌅 Кожні 10 раундів нова епоха: дорожче утримання, частіші катастрофи, обов'язковий податок і вибір із 3 дарів.",
-  "💥 Королівство падає після 3 раундів несплаченого утримання або коли не лишиться жодної будівлі. Будь-коли можна зректися й порахувати очки.",
-  "💾 Вільну гру можна відкласти й повернутися до кампанії. Результати мають власну вкладку в Залі слави і 5 власних досягнень."
+  "💾 Вільну гру можна експортувати у файл (вікно Кампанія → Експортувати гру).",
+  "📊 Щораунду гра тихо записує статистику (слава, ресурси, будівлі, утримання, розділ). Вона йде з експортом і допомагає налаштувати складність."
  ],
  "notes_hu": [
-  "🏰 Új mód: Szabad játék – végtelen királyság fejezetek nélkül. A főmenüben találod.",
-  "⚙️ Indulás előtt beállítod a csomagokat (mind a 12-t), a nehéz időket (Enyhe, Normál, Kegyetlen, Végzet), az Automát és a kezdést.",
-  "🌅 Minden 10. körben új kor: drágább fenntartás, gyakoribb katasztrófák, kötelező adó és választás 3 ajándék közül.",
-  "💥 A királyság 3 kör kifizetetlen fenntartás után vagy épület nélkül elbukik. Bármikor lemondhatsz és megszámolhatod a pontokat.",
-  "💾 A szabad játék félretehető, hogy visszatérj a hadjárathoz. Az eredményeknek saját füle van a Dicsőségcsarnokban és 5 saját eredmény."
+  "💾 A szabad játék fájlba exportálható (Hadjárat ablak → Játék exportálása).",
+  "📊 A játék minden körben csendben statisztikát ír (dicsőség, nyersanyagok, épületek, fenntartás, fejezet). Az exporttal együtt megy, és segít beállítani a nehézséget."
  ],
  "notes_sv": [
-  "🏰 Nytt läge Fritt spel – ett oändligt rike utan kapitel. Du hittar det i huvudmenyn.",
-  "⚙️ Före start ställer du in paket (alla 12), svåra tider (Milda, Normala, Grymma, Undergång), Automan och starten.",
-  "🌅 Var 10:e omgång en ny epok: dyrare underhåll, fler katastrofer, obligatorisk skatt och val mellan 3 gåvor.",
-  "💥 Riket faller efter 3 omgångar obetalt underhåll eller när ingen byggnad finns kvar. Du kan abdikera när som helst och räkna poängen.",
-  "💾 Fritt spel kan läggas undan för att gå tillbaka till kampanjen. Resultaten har en egen flik i Ärans hall och 5 egna prestationer."
+  "💾 Fritt spel kan exporteras till en fil (fönstret Kampanj → Exportera spelet).",
+  "📊 Varje omgång sparar spelet tyst statistik (ära, resurser, byggnader, underhåll, kapitel). Den följer med exporten och hjälper till att justera svårigheten."
  ]
 }
