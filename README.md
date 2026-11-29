@@ -1,4 +1,4 @@
-# 👑 Znovuzrození království v0.14.1
+# 👑 Znovuzrození království v0.15.0
 
 Komiksová legacy karetní hra v jednom HTML souboru. Obnov zchudlé království,
 vylepšuj kreslené karty, lep trvalé pečetě, plň deset kapitol kampaně a vyhraj Válku o korunu.
@@ -28,8 +28,12 @@ Nainstalovaná hra novou verzi sama najde, ukáže co je nového a nainstaluje j
 Kreslené obrázky karet, událostí, ikony a mapa jsou ve složce `obrazky/` (WebP), která se nahrává **jen jednou**
 a do dalších verzí se už nepřidává. Když složka chybí, hra kreslí obrázky jako dřív.
 
-## Novinky ve verzi 0.14.1
-- 📚 Sbírku karet jde vynulovat tlačítkem dole v okně Sbírka. Zůstanou v ní jen karty, které máš právě na stole. Kampaň, Síň slávy ani úspěchy se nemění.
+## Novinky ve verzi 0.15.0
+- 📦 Nové okno Balíčky karet (v Menu). U každého balíku vidíš, kolik karet ještě čeká v balíčku a kdy ho kampaň přidá sama.
+- 📜 Balíky se přidávají samy po kapitolách: I Cech obchodníků, II Královské události, III Temné hvozdy, IV Magie a záhady, V Vojsko, VI Hrdinové, VII Události, VIII Stavby, IX Nepřátelé. Přístav, Sever a Relikvie jsou volitelné.
+- ⚖️ Sláva, poražení a pečetě se počítají jen od začátku kapitoly a každá kapitola trvá aspoň 2 kola – už se nesplní několik kapitol naráz.
+- ⚔️ Když kapitola chce poražené nepřátele a na stole žádný není, na začátku kola jeden přijde.
+- 🏛️ Úspěch Strážce trůnu ukazuje, kde se berou trvalé karty.
 
 ## Soubory
 | Soubor | K čemu je |

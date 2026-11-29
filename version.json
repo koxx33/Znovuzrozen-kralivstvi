@@ -1,30 +1,66 @@
 {
- "version": "0.14.1",
+ "version": "0.15.0",
  "notes": [
-  "📚 Sbírku karet jde vynulovat tlačítkem dole v okně Sbírka. Zůstanou v ní jen karty, které máš právě na stole. Kampaň, Síň slávy ani úspěchy se nemění."
+  "📦 Nové okno Balíčky karet (v Menu). U každého balíku vidíš, kolik karet ještě čeká v balíčku a kdy ho kampaň přidá sama.",
+  "📜 Balíky se přidávají samy po kapitolách: I Cech obchodníků, II Královské události, III Temné hvozdy, IV Magie a záhady, V Vojsko, VI Hrdinové, VII Události, VIII Stavby, IX Nepřátelé. Přístav, Sever a Relikvie jsou volitelné.",
+  "⚖️ Sláva, poražení a pečetě se počítají jen od začátku kapitoly a každá kapitola trvá aspoň 2 kola – už se nesplní několik kapitol naráz.",
+  "⚔️ Když kapitola chce poražené nepřátele a na stole žádný není, na začátku kola jeden přijde.",
+  "🏛️ Úspěch Strážce trůnu ukazuje, kde se berou trvalé karty."
  ],
  "notes_en": [
-  "📚 You can reset the card collection with the button at the bottom of the Collection window. Only the cards currently on your table stay. Campaign, Hall of Fame and achievements are unchanged."
+  "📦 New Card packs window (in the Menu). For each pack you see how many cards still wait in the deck and when the campaign adds it by itself.",
+  "📜 Packs are added by themselves after chapters: I Merchants' Guild, II Royal Events, III Dark Woods, IV Magic and Mysteries, V Army, VI Heroes, VII Events, VIII Buildings, IX Enemies. Harbour, North and Relics are optional.",
+  "⚖️ Glory, defeated enemies and seals count only from the start of the chapter and every chapter lasts at least 2 rounds – no more finishing several chapters at once.",
+  "⚔️ If a chapter wants defeated enemies and there is none on the table, one comes at the start of the round.",
+  "🏛️ The Guardian of the Throne achievement shows where permanent cards come from."
  ],
  "notes_de": [
-  "📚 Die Kartensammlung lässt sich mit der Taste unten im Fenster Sammlung zurücksetzen. Nur die Karten auf dem Tisch bleiben. Kampagne, Ruhmeshalle und Erfolge bleiben unverändert."
+  "📦 Neues Fenster Kartenpakete (im Menü). Bei jedem Paket siehst du, wie viele Karten noch im Stapel warten und wann die Kampagne es selbst hinzufügt.",
+  "📜 Pakete kommen nach den Kapiteln von selbst dazu: I Händlergilde, II Königliche Ereignisse, III Dunkle Wälder, IV Magie und Mysterien, V Heer, VI Helden, VII Ereignisse, VIII Bauten, IX Feinde. Hafen, Norden und Reliquien sind optional.",
+  "⚖️ Ruhm, besiegte Feinde und Siegel zählen erst ab Kapitelbeginn, und jedes Kapitel dauert mindestens 2 Runden – nie mehr mehrere Kapitel auf einmal.",
+  "⚔️ Verlangt ein Kapitel besiegte Feinde und liegt keiner auf dem Tisch, kommt zu Rundenbeginn einer.",
+  "🏛️ Der Erfolg Hüter des Throns zeigt, woher Dauerkarten kommen."
  ],
  "notes_pl": [
-  "📚 Kolekcję kart można wyzerować przyciskiem na dole okna Kolekcja. Zostają tylko karty, które masz na stole. Kampania, Galeria sław i osiągnięcia się nie zmieniają."
+  "📦 Nowe okno Pakiety kart (w Menu). Przy każdym pakiecie widzisz, ile kart jeszcze czeka w talii i kiedy kampania doda go sama.",
+  "📜 Pakiety dochodzą same po rozdziałach: I Cech kupców, II Wydarzenia królewskie, III Mroczne knieje, IV Magia i tajemnice, V Wojsko, VI Bohaterowie, VII Wydarzenia, VIII Budowle, IX Wrogowie. Port, Północ i Relikwie są opcjonalne.",
+  "⚖️ Chwała, pokonani wrogowie i pieczęcie liczą się od początku rozdziału, a każdy rozdział trwa co najmniej 2 rundy – koniec z kilkoma rozdziałami naraz.",
+  "⚔️ Gdy rozdział wymaga pokonanych wrogów, a na stole żadnego nie ma, na początku rundy jeden przybędzie.",
+  "🏛️ Osiągnięcie Strażnik tronu pokazuje, skąd biorą się karty stałe."
  ],
  "notes_fr": [
-  "📚 La collection de cartes peut être réinitialisée avec le bouton en bas de la fenêtre Collection. Seules les cartes sur la table restent. Campagne, Panthéon et succès ne changent pas."
+  "📦 Nouvelle fenêtre Paquets de cartes (dans le Menu). Pour chaque paquet tu vois combien de cartes attendent encore et quand la campagne l'ajoute d'elle-même.",
+  "📜 Les paquets s'ajoutent seuls après les chapitres : I Guilde des marchands, II Événements royaux, III Bois sombres, IV Magie et mystères, V Armée, VI Héros, VII Événements, VIII Bâtiments, IX Ennemis. Port, Nord et Reliques sont facultatifs.",
+  "⚖️ Gloire, ennemis vaincus et sceaux ne comptent qu'à partir du début du chapitre et chaque chapitre dure au moins 2 manches – fini plusieurs chapitres d'un coup.",
+  "⚔️ Si un chapitre demande des ennemis vaincus et qu'il n'y en a aucun sur la table, un ennemi arrive en début de manche.",
+  "🏛️ Le succès Gardien du trône indique d'où viennent les cartes permanentes."
  ],
  "notes_es": [
-  "📚 La colección de cartas se puede reiniciar con el botón al final de la ventana Colección. Solo se quedan las cartas de la mesa. Campaña, Salón de la fama y logros no cambian."
+  "📦 Nueva ventana Paquetes de cartas (en el Menú). En cada paquete ves cuántas cartas quedan en el mazo y cuándo lo añade la campaña sola.",
+  "📜 Los paquetes se añaden solos tras los capítulos: I Gremio de mercaderes, II Eventos reales, III Bosques oscuros, IV Magia y misterios, V Ejército, VI Héroes, VII Eventos, VIII Edificios, IX Enemigos. Puerto, Norte y Reliquias son opcionales.",
+  "⚖️ La gloria, los enemigos derrotados y los sellos cuentan desde el inicio del capítulo y cada capítulo dura al menos 2 rondas: ya no se cumplen varios capítulos a la vez.",
+  "⚔️ Si un capítulo pide enemigos derrotados y no hay ninguno en la mesa, llega uno al inicio de la ronda.",
+  "🏛️ El logro Guardián del trono muestra de dónde salen las cartas permanentes."
  ],
  "notes_uk": [
-  "📚 Колекцію карт можна скинути кнопкою внизу вікна Колекція. Залишаються лише карти на столі. Кампанія, Зала слави й досягнення не змінюються."
+  "📦 Нове вікно Набори карт (у Меню). Біля кожного набору видно, скільки карт ще чекає в колоді і коли кампанія додасть його сама.",
+  "📜 Набори додаються самі після розділів: I Гільдія купців, II Королівські події, III Темні хащі, IV Магія й таємниці, V Військо, VI Герої, VII Події, VIII Споруди, IX Вороги. Порт, Північ і Реліквії – за бажанням.",
+  "⚖️ Слава, переможені вороги й печатки рахуються від початку розділу, і кожен розділ триває щонайменше 2 раунди – більше жодних кількох розділів одразу.",
+  "⚔️ Якщо розділ вимагає переможених ворогів, а на столі жодного немає, на початку раунду один прийде.",
+  "🏛️ Досягнення Охоронець трону показує, звідки беруться постійні карти."
  ],
  "notes_hu": [
-  "📚 A kártyagyűjtemény a Gyűjtemény ablak alján lévő gombbal nullázható. Csak az asztalon lévő kártyák maradnak. A hadjárat, a Dicsőségcsarnok és az eredmények nem változnak."
+  "📦 Új Kártyacsomagok ablak (a Menüben). Minden csomagnál látod, hány kártya vár még a pakliban, és mikor adja hozzá magától a hadjárat.",
+  "📜 A csomagok maguktól kerülnek be a fejezetek után: I Kereskedőcéh, II Királyi események, III Sötét rengeteg, IV Mágia és rejtélyek, V Hadsereg, VI Hősök, VII Események, VIII Épületek, IX Ellenségek. A Kikötő, az Észak és az Ereklyék választhatók.",
+  "⚖️ A dicsőség, a legyőzött ellenségek és a pecsétek a fejezet elejétől számítanak, és minden fejezet legalább 2 körig tart – nincs több fejezet egyszerre.",
+  "⚔️ Ha a fejezet legyőzött ellenséget kér, és nincs egy sem az asztalon, a kör elején érkezik egy.",
+  "🏛️ A Trón őrzője eredmény megmutatja, honnan jönnek az állandó kártyák."
  ],
  "notes_sv": [
-  "📚 Kortsamlingen kan nollställas med knappen längst ner i fönstret Samling. Bara korten på bordet blir kvar. Kampanj, Ärans hall och prestationer ändras inte."
+  "📦 Nytt fönster Kortpaket (i Menyn). För varje paket ser du hur många kort som väntar i leken och när kampanjen lägger till det själv.",
+  "📜 Paket läggs till av sig själva efter kapitlen: I Köpmannagillet, II Kungliga händelser, III Mörka skogar, IV Magi och mysterier, V Armé, VI Hjältar, VII Händelser, VIII Byggnader, IX Fiender. Hamn, Norden och Reliker är valfria.",
+  "⚖️ Ära, besegrade fiender och sigill räknas från kapitlets början och varje kapitel varar minst 2 omgångar – inga fler kapitel på en gång.",
+  "⚔️ Om ett kapitel kräver besegrade fiender och ingen finns på bordet kommer en i början av omgången.",
+  "🏛️ Prestationen Tronens väktare visar var permanenta kort kommer ifrån."
  ]
 }
