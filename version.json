@@ -1,39 +1,39 @@
 {
- "version": "0.16.3",
+ "version": "0.16.4",
  "notes": [
-  "📂 Volnou hru jde nahrát ze souboru – v okně Volná hra (Nahrát ze souboru) nebo přes Importovat v kampani. Kampaň zůstane nedotčená.",
-  "⚔️ Žold: když na údržbu nestačí zlato, chybějící část doplní síla, která by jinak propadla (3⚔️ = 1🪙). Platí v kampani i ve volné hře."
+  "⏳ Oprava: kolo, ve kterém dokončíš kapitolu, se do další už nepočítá. Kapitola I–V trvá aspoň 2 celá kola, Válka o korunu (VI–X) aspoň 3.",
+  "🏆 Cíl slávy kapitol roste s říší: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_en": [
-  "📂 Free play can be loaded from a file – in the Free play window (Load from file) or via Import in the campaign. The campaign stays untouched.",
-  "⚔️ Soldiers' pay: when gold isn't enough for upkeep, strength that would go to waste covers the rest (3⚔️ = 1🪙). Works in the campaign and in free play."
+  "⏳ Fix: the round in which you finish a chapter no longer counts toward the next one. Chapters I–V last at least 2 full rounds, the War for the Crown (VI–X) at least 3.",
+  "🏆 The chapters' glory goal grows with the kingdom: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_de": [
-  "📂 Freies Spiel lässt sich aus einer Datei laden – im Fenster Freies Spiel (Aus Datei laden) oder über Importieren in der Kampagne. Die Kampagne bleibt unberührt.",
-  "⚔️ Sold: Reicht das Gold nicht für den Unterhalt, deckt Stärke, die sonst verfallen würde, den Rest (3⚔️ = 1🪙). Gilt in Kampagne und freiem Spiel."
+  "⏳ Korrektur: Die Runde, in der du ein Kapitel beendest, zählt nicht mehr zum nächsten. Kapitel I–V dauern mindestens 2 volle Runden, der Krieg um die Krone (VI–X) mindestens 3.",
+  "🏆 Das Ruhmesziel der Kapitel wächst mit dem Reich: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_pl": [
-  "📂 Wolną grę można wczytać z pliku – w oknie Wolna gra (Wczytaj z pliku) albo przez Import w kampanii. Kampania pozostaje nietknięta.",
-  "⚔️ Żołd: gdy złota nie starcza na utrzymanie, resztę pokryje siła, która i tak by przepadła (3⚔️ = 1🪙). Działa w kampanii i w wolnej grze."
+  "⏳ Poprawka: runda, w której kończysz rozdział, nie liczy się już do następnego. Rozdziały I–V trwają co najmniej 2 pełne rundy, Wojna o koronę (VI–X) co najmniej 3.",
+  "🏆 Cel chwały rozdziałów rośnie wraz z królestwem: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_fr": [
-  "📂 La partie libre peut être chargée depuis un fichier – dans la fenêtre Partie libre (Charger depuis un fichier) ou via Importer dans la campagne. La campagne reste intacte.",
-  "⚔️ Solde : si l'or ne suffit pas pour l'entretien, la force qui serait perdue couvre le reste (3⚔️ = 1🪙). Valable en campagne et en partie libre."
+  "⏳ Correctif : la manche où tu termines un chapitre ne compte plus pour le suivant. Les chapitres I–V durent au moins 2 manches complètes, la Guerre pour la couronne (VI–X) au moins 3.",
+  "🏆 L'objectif de gloire des chapitres grandit avec le royaume : 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_es": [
-  "📂 El juego libre se puede cargar desde un archivo: en la ventana Juego libre (Cargar desde archivo) o con Importar en la campaña. La campaña queda intacta.",
-  "⚔️ Soldada: si el oro no alcanza para el mantenimiento, la fuerza que se perdería cubre el resto (3⚔️ = 1🪙). Vale en la campaña y en el juego libre."
+  "⏳ Corrección: la ronda en la que terminas un capítulo ya no cuenta para el siguiente. Los capítulos I–V duran al menos 2 rondas completas, la Guerra por la corona (VI–X) al menos 3.",
+  "🏆 El objetivo de gloria de los capítulos crece con el reino: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_uk": [
-  "📂 Вільну гру можна завантажити з файлу – у вікні Вільна гра (Завантажити з файлу) або через Імпорт у кампанії. Кампанія залишається недоторканою.",
-  "⚔️ Платня: коли золота на утримання не вистачає, решту покриє сила, яка інакше пропала б (3⚔️ = 1🪙). Діє в кампанії й у вільній грі."
+  "⏳ Виправлення: раунд, у якому завершуєш розділ, більше не зараховується до наступного. Розділи I–V тривають щонайменше 2 повні раунди, Війна за корону (VI–X) – щонайменше 3.",
+  "🏆 Ціль слави розділів зростає разом із королівством: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_hu": [
-  "📂 A szabad játék fájlból is betölthető – a Szabad játék ablakban (Betöltés fájlból) vagy a hadjárat Importálás gombjával. A hadjárat érintetlen marad.",
-  "⚔️ Zsold: ha az arany nem elég a fenntartásra, a maradékot az egyébként elvesző erő pótolja (3⚔️ = 1🪙). Hadjáratban és szabad játékban is."
+  "⏳ Javítás: az a kör, amelyben befejezel egy fejezetet, már nem számít bele a következőbe. Az I–V. fejezet legalább 2 teljes körig tart, a Háború a koronáért (VI–X) legalább 3-ig.",
+  "🏆 A fejezetek dicsőségcélja a királysággal együtt nő: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ],
  "notes_sv": [
-  "📂 Fritt spel kan läsas in från fil – i fönstret Fritt spel (Läs in från fil) eller via Importera i kampanjen. Kampanjen förblir orörd.",
-  "⚔️ Sold: räcker inte guldet till underhållet täcker styrka som annars går förlorad resten (3⚔️ = 1🪙). Gäller i kampanjen och i fritt spel."
+  "⏳ Rättelse: omgången då du avslutar ett kapitel räknas inte längre till nästa. Kapitel I–V varar minst 2 hela omgångar, Kriget om kronan (VI–X) minst 3.",
+  "🏆 Kapitlens äramål växer med riket: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
  ]
 }
