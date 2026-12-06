@@ -1,39 +1,57 @@
 {
- "version": "0.16.5",
+ "version": "0.17.0",
  "notes": [
-  "🖼️ Ilustrace se po spuštění s internetem stáhnou do telefonu všechny najednou (asi 35 MB, jednou za verzi). Hra je pak ukáže i bez připojení – dřív jen ty, které už jednou viděla.",
-  "🎨 Když obrázek chybí, hra místo prázdného okénka nakreslí původní kresbu."
+  "📜 Nový rozvrh balíků v kampani: I Cech · II Královské události · III Temné hvozdy · IV Magie · V Vojsko + Přístav a moře · VI Hrdinové + Sever · VII Události · VIII Stavby + Nepřátelé · IX Relikvie. Kapitola X už nemá v balíčku jen nepřátele.",
+  "🧭 Výprava za hranice: když je balíček prázdný, za 4🪙 přivedeš novou budovu nebo obchodníka z balíků, které už máš (ne bossy, nejvýš 2 stejné).",
+  "⚔️ Druhý útok: na nepřítele, se kterým jsi už v kole bojoval, zaútočíš ještě jednou – stojí 6⚔️ navíc.",
+  "🧱 Stavitelé hradu (okno Mapa): jednou za kolo 5🪵 + 5🪨 → +3 slávy dynastie. Zbytky surovin už nepropadají zbytečně."
  ],
  "notes_en": [
-  "🖼️ When the game starts online, all illustrations download to the phone at once (about 35 MB, once per version). The game then shows them even offline – before, only the ones it had already displayed.",
-  "🎨 If a picture is missing, the game draws the original drawing instead of an empty frame."
+  "📜 New pack schedule in the campaign: I Guild · II Royal Events · III Dark Woods · IV Magic · V Army + Harbour · VI Heroes + North · VII Events · VIII Buildings + Enemies · IX Relics. Chapter X no longer has only enemies in the deck.",
+  "🧭 Beyond the borders: when the deck is empty, for 4🪙 you bring a new building or merchant from packs you already have (no bosses, at most 2 of a kind).",
+  "⚔️ Second attack: an enemy you already fought this round can be attacked once more – it costs 6⚔️ extra.",
+  "🧱 Castle builders (Map window): once per round 5🪵 + 5🪨 → +3 dynasty glory. Leftover resources no longer go to waste."
  ],
  "notes_de": [
-  "🖼️ Beim Start mit Internet werden alle Illustrationen auf einmal aufs Handy geladen (etwa 35 MB, einmal pro Version). Danach zeigt das Spiel sie auch offline – bisher nur die schon einmal gezeigten.",
-  "🎨 Fehlt ein Bild, zeichnet das Spiel statt eines leeren Rahmens die ursprüngliche Zeichnung."
+  "📜 Neuer Paketplan in der Kampagne: I Gilde · II Königliche Ereignisse · III Dunkle Wälder · IV Magie · V Heer + Hafen · VI Helden + Norden · VII Ereignisse · VIII Bauten + Feinde · IX Reliquien. Kapitel X hat nicht mehr nur Feinde im Stapel.",
+  "🧭 Über die Grenzen: Ist der Stapel leer, holst du für 4🪙 ein neues Gebäude oder einen Händler aus vorhandenen Paketen (keine Bosse, höchstens 2 gleiche).",
+  "⚔️ Zweiter Angriff: Einen Feind, mit dem du diese Runde schon gekämpft hast, kannst du noch einmal angreifen – kostet 6⚔️ extra.",
+  "🧱 Burgbaumeister (Fenster Karte): einmal pro Runde 5🪵 + 5🪨 → +3 Dynastieruhm. Übrige Rohstoffe verfallen nicht mehr nutzlos."
  ],
  "notes_pl": [
-  "🖼️ Po uruchomieniu z internetem wszystkie ilustracje pobiorą się na telefon naraz (ok. 35 MB, raz na wersję). Gra pokaże je potem także bez połączenia – wcześniej tylko te, które już raz wyświetliła.",
-  "🎨 Gdy brakuje obrazka, gra zamiast pustego okienka narysuje pierwotny rysunek."
+  "📜 Nowy plan pakietów w kampanii: I Cech · II Wydarzenia królewskie · III Mroczne knieje · IV Magia · V Wojsko + Port · VI Bohaterowie + Północ · VII Wydarzenia · VIII Budowle + Wrogowie · IX Relikwie. Rozdział X nie ma już w talii samych wrogów.",
+  "🧭 Wyprawa za granicę: gdy talia jest pusta, za 4🪙 sprowadzisz nowy budynek lub kupca z posiadanych pakietów (bez bossów, najwyżej 2 takie same).",
+  "⚔️ Drugi atak: wroga, z którym już w tej rundzie walczyłeś, zaatakujesz jeszcze raz – kosztuje 6⚔️ więcej.",
+  "🧱 Budowniczowie zamku (okno Mapa): raz na rundę 5🪵 + 5🪨 → +3 chwały dynastii. Resztki surowców już nie przepadają."
  ],
  "notes_fr": [
-  "🖼️ Au lancement avec internet, toutes les illustrations sont téléchargées sur le téléphone d'un coup (environ 35 Mo, une fois par version). Le jeu les affiche ensuite même hors ligne – avant, seulement celles déjà vues.",
-  "🎨 Si une image manque, le jeu dessine le dessin d'origine au lieu d'un cadre vide."
+  "📜 Nouveau calendrier des paquets en campagne : I Guilde · II Événements royaux · III Bois sombres · IV Magie · V Armée + Port · VI Héros + Nord · VII Événements · VIII Bâtiments + Ennemis · IX Reliques. Le chapitre X n'a plus que des ennemis dans le paquet.",
+  "🧭 Au-delà des frontières : quand le paquet est vide, pour 4🪙 tu fais venir un nouveau bâtiment ou marchand de tes paquets (pas de boss, au plus 2 identiques).",
+  "⚔️ Seconde attaque : un ennemi déjà combattu cette manche peut être attaqué encore une fois – cela coûte 6⚔️ de plus.",
+  "🧱 Bâtisseurs du château (fenêtre Carte) : une fois par manche 5🪵 + 5🪨 → +3 gloire de la dynastie. Les restes de ressources ne sont plus perdus."
  ],
  "notes_es": [
-  "🖼️ Al iniciar con internet, todas las ilustraciones se descargan al teléfono de una vez (unos 35 MB, una vez por versión). Luego el juego las muestra también sin conexión; antes, solo las ya vistas.",
-  "🎨 Si falta una imagen, el juego dibuja el dibujo original en lugar de un marco vacío."
+  "📜 Nuevo calendario de paquetes en la campaña: I Gremio · II Eventos reales · III Bosques oscuros · IV Magia · V Ejército + Puerto · VI Héroes + Norte · VII Eventos · VIII Edificios + Enemigos · IX Reliquias. El capítulo X ya no tiene solo enemigos en el mazo.",
+  "🧭 Más allá de las fronteras: cuando el mazo está vacío, por 4🪙 traes un edificio o mercader nuevo de tus paquetes (sin jefes, como mucho 2 iguales).",
+  "⚔️ Segundo ataque: a un enemigo con el que ya luchaste esta ronda puedes atacarlo otra vez; cuesta 6⚔️ extra.",
+  "🧱 Constructores del castillo (ventana Mapa): una vez por ronda 5🪵 + 5🪨 → +3 gloria de la dinastía. Los recursos sobrantes ya no se pierden."
  ],
  "notes_uk": [
-  "🖼️ Під час запуску з інтернетом усі ілюстрації завантажуються на телефон одразу (близько 35 МБ, раз на версію). Потім гра показує їх і без мережі – раніше лише ті, що вже бачила.",
-  "🎨 Якщо зображення бракує, гра замість порожньої рамки намалює початковий малюнок."
+  "📜 Новий розклад наборів у кампанії: I Гільдія · II Королівські події · III Темні хащі · IV Магія · V Військо + Порт · VI Герої + Північ · VII Події · VIII Споруди + Вороги · IX Реліквії. У розділі X в колоді вже не лише вороги.",
+  "🧭 Похід за кордон: коли колода порожня, за 4🪙 приведеш нову будівлю або купця з наявних наборів (без босів, щонайбільше 2 однакові).",
+  "⚔️ Друга атака: ворога, з яким ти вже бився в раунді, можна атакувати ще раз – коштує 6⚔️ додатково.",
+  "🧱 Будівничі замку (вікно Мапа): раз за раунд 5🪵 + 5🪨 → +3 слави династії. Залишки ресурсів більше не пропадають."
  ],
  "notes_hu": [
-  "🖼️ Internettel indítva az összes illusztráció egyszerre letöltődik a telefonra (kb. 35 MB, verziónként egyszer). A játék ezután offline is mutatja őket – korábban csak a már egyszer látottakat.",
-  "🎨 Ha egy kép hiányzik, a játék üres keret helyett az eredeti rajzot rajzolja ki."
+  "📜 Új csomagbeosztás a hadjáratban: I Céh · II Királyi események · III Sötét rengeteg · IV Mágia · V Hadsereg + Kikötő · VI Hősök + Észak · VII Események · VIII Épületek + Ellenségek · IX Ereklyék. A X. fejezetben már nem csak ellenségek vannak a pakliban.",
+  "🧭 Határon túli expedíció: ha üres a pakli, 4🪙-ért új épületet vagy kereskedőt hozol a meglévő csomagokból (főellenség nélkül, legfeljebb 2 egyforma).",
+  "⚔️ Második támadás: azt az ellenséget, akivel ebben a körben már harcoltál, még egyszer megtámadhatod – 6⚔️-val többe kerül.",
+  "🧱 Várépítők (Térkép ablak): körönként egyszer 5🪵 + 5🪨 → +3 dinasztikus dicsőség. A maradék nyersanyag már nem vész kárba."
  ],
  "notes_sv": [
-  "🖼️ När spelet startas med internet laddas alla illustrationer ner till telefonen på en gång (cirka 35 MB, en gång per version). Sedan visar spelet dem även offline – tidigare bara de som redan visats.",
-  "🎨 Saknas en bild ritar spelet den ursprungliga teckningen i stället för en tom ram."
+  "📜 Nytt paketschema i kampanjen: I Gillet · II Kungliga händelser · III Mörka skogar · IV Magi · V Armé + Hamn · VI Hjältar + Norden · VII Händelser · VIII Byggnader + Fiender · IX Reliker. Kapitel X har inte längre bara fiender i leken.",
+  "🧭 Bortom gränserna: när leken är tom hämtar du för 4🪙 en ny byggnad eller köpman ur dina paket (inga bossar, högst 2 likadana).",
+  "⚔️ Andra anfallet: en fiende du redan stridit mot i omgången kan anfallas en gång till – kostar 6⚔️ extra.",
+  "🧱 Borgbyggare (fönstret Karta): en gång per omgång 5🪵 + 5🪨 → +3 dynastiära. Överblivna resurser går inte längre förlorade."
  ]
 }
