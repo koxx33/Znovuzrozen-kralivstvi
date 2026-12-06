@@ -1,4 +1,4 @@
-# 👑 Znovuzrození království v0.17.0
+# 👑 Znovuzrození království v0.17.1
 
 Komiksová legacy karetní hra v jednom HTML souboru. Obnov zchudlé království,
 vylepšuj kreslené karty, lep trvalé pečetě, plň deset kapitol kampaně a vyhraj Válku o korunu.
@@ -28,11 +28,9 @@ Nainstalovaná hra novou verzi sama najde, ukáže co je nového a nainstaluje j
 Kreslené obrázky karet, událostí, ikony a mapa jsou ve složce `obrazky/` (WebP), která se nahrává **jen jednou**
 a do dalších verzí se už nepřidává. Když složka chybí, hra kreslí obrázky jako dřív.
 
-## Novinky ve verzi 0.17.0
-- 📜 Nový rozvrh balíků v kampani: I Cech · II Královské události · III Temné hvozdy · IV Magie · V Vojsko + Přístav a moře · VI Hrdinové + Sever · VII Události · VIII Stavby + Nepřátelé · IX Relikvie. Kapitola X už nemá v balíčku jen nepřátele.
-- 🧭 Výprava za hranice: když je balíček prázdný, za 4🪙 přivedeš novou budovu nebo obchodníka z balíků, které už máš (ne bossy, nejvýš 2 stejné).
-- ⚔️ Druhý útok: na nepřítele, se kterým jsi už v kole bojoval, zaútočíš ještě jednou – stojí 6⚔️ navíc.
-- 🧱 Stavitelé hradu (okno Mapa): jednou za kolo 5🪵 + 5🪨 → +3 slávy dynastie. Zbytky surovin už nepropadají zbytečně.
+## Novinky ve verzi 0.17.1
+- 🗺️ Mapa je přehlednější: stejné budovy na stejné úrovni se spojí do jedné ikonky s počtem (×2, ×3…), budovy mají víc místa a hustota se přizpůsobí velikosti říše.
+- 🔍 Názvy budov se ukážou až po přiblížení, štítky čtvrtí jen při oddálení – nepřekrývají se.
 
 ## Soubory
 | Soubor | K čemu je |

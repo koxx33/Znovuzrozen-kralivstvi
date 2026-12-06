@@ -1,57 +1,39 @@
 {
- "version": "0.17.0",
+ "version": "0.17.1",
  "notes": [
-  "📜 Nový rozvrh balíků v kampani: I Cech · II Královské události · III Temné hvozdy · IV Magie · V Vojsko + Přístav a moře · VI Hrdinové + Sever · VII Události · VIII Stavby + Nepřátelé · IX Relikvie. Kapitola X už nemá v balíčku jen nepřátele.",
-  "🧭 Výprava za hranice: když je balíček prázdný, za 4🪙 přivedeš novou budovu nebo obchodníka z balíků, které už máš (ne bossy, nejvýš 2 stejné).",
-  "⚔️ Druhý útok: na nepřítele, se kterým jsi už v kole bojoval, zaútočíš ještě jednou – stojí 6⚔️ navíc.",
-  "🧱 Stavitelé hradu (okno Mapa): jednou za kolo 5🪵 + 5🪨 → +3 slávy dynastie. Zbytky surovin už nepropadají zbytečně."
+  "🗺️ Mapa je přehlednější: stejné budovy na stejné úrovni se spojí do jedné ikonky s počtem (×2, ×3…), budovy mají víc místa a hustota se přizpůsobí velikosti říše.",
+  "🔍 Názvy budov se ukážou až po přiblížení, štítky čtvrtí jen při oddálení – nepřekrývají se."
  ],
  "notes_en": [
-  "📜 New pack schedule in the campaign: I Guild · II Royal Events · III Dark Woods · IV Magic · V Army + Harbour · VI Heroes + North · VII Events · VIII Buildings + Enemies · IX Relics. Chapter X no longer has only enemies in the deck.",
-  "🧭 Beyond the borders: when the deck is empty, for 4🪙 you bring a new building or merchant from packs you already have (no bosses, at most 2 of a kind).",
-  "⚔️ Second attack: an enemy you already fought this round can be attacked once more – it costs 6⚔️ extra.",
-  "🧱 Castle builders (Map window): once per round 5🪵 + 5🪨 → +3 dynasty glory. Leftover resources no longer go to waste."
+  "🗺️ The map is clearer: identical buildings at the same level merge into one icon with a count (×2, ×3…), buildings get more room and the density adapts to the size of the kingdom.",
+  "🔍 Building names appear only when zoomed in, district labels only when zoomed out – they no longer overlap."
  ],
  "notes_de": [
-  "📜 Neuer Paketplan in der Kampagne: I Gilde · II Königliche Ereignisse · III Dunkle Wälder · IV Magie · V Heer + Hafen · VI Helden + Norden · VII Ereignisse · VIII Bauten + Feinde · IX Reliquien. Kapitel X hat nicht mehr nur Feinde im Stapel.",
-  "🧭 Über die Grenzen: Ist der Stapel leer, holst du für 4🪙 ein neues Gebäude oder einen Händler aus vorhandenen Paketen (keine Bosse, höchstens 2 gleiche).",
-  "⚔️ Zweiter Angriff: Einen Feind, mit dem du diese Runde schon gekämpft hast, kannst du noch einmal angreifen – kostet 6⚔️ extra.",
-  "🧱 Burgbaumeister (Fenster Karte): einmal pro Runde 5🪵 + 5🪨 → +3 Dynastieruhm. Übrige Rohstoffe verfallen nicht mehr nutzlos."
+  "🗺️ Die Karte ist übersichtlicher: Gleiche Gebäude derselben Stufe verschmelzen zu einem Symbol mit Anzahl (×2, ×3…), Gebäude haben mehr Platz und die Dichte passt sich der Größe des Reichs an.",
+  "🔍 Gebäudenamen erscheinen erst beim Hineinzoomen, Viertelschilder nur beim Herauszoomen – sie überdecken sich nicht mehr."
  ],
  "notes_pl": [
-  "📜 Nowy plan pakietów w kampanii: I Cech · II Wydarzenia królewskie · III Mroczne knieje · IV Magia · V Wojsko + Port · VI Bohaterowie + Północ · VII Wydarzenia · VIII Budowle + Wrogowie · IX Relikwie. Rozdział X nie ma już w talii samych wrogów.",
-  "🧭 Wyprawa za granicę: gdy talia jest pusta, za 4🪙 sprowadzisz nowy budynek lub kupca z posiadanych pakietów (bez bossów, najwyżej 2 takie same).",
-  "⚔️ Drugi atak: wroga, z którym już w tej rundzie walczyłeś, zaatakujesz jeszcze raz – kosztuje 6⚔️ więcej.",
-  "🧱 Budowniczowie zamku (okno Mapa): raz na rundę 5🪵 + 5🪨 → +3 chwały dynastii. Resztki surowców już nie przepadają."
+  "🗺️ Mapa jest czytelniejsza: takie same budynki na tym samym poziomie łączą się w jedną ikonę z liczbą (×2, ×3…), budynki mają więcej miejsca, a gęstość dopasowuje się do wielkości królestwa.",
+  "🔍 Nazwy budynków pokazują się dopiero po przybliżeniu, etykiety dzielnic tylko po oddaleniu – już na siebie nie nachodzą."
  ],
  "notes_fr": [
-  "📜 Nouveau calendrier des paquets en campagne : I Guilde · II Événements royaux · III Bois sombres · IV Magie · V Armée + Port · VI Héros + Nord · VII Événements · VIII Bâtiments + Ennemis · IX Reliques. Le chapitre X n'a plus que des ennemis dans le paquet.",
-  "🧭 Au-delà des frontières : quand le paquet est vide, pour 4🪙 tu fais venir un nouveau bâtiment ou marchand de tes paquets (pas de boss, au plus 2 identiques).",
-  "⚔️ Seconde attaque : un ennemi déjà combattu cette manche peut être attaqué encore une fois – cela coûte 6⚔️ de plus.",
-  "🧱 Bâtisseurs du château (fenêtre Carte) : une fois par manche 5🪵 + 5🪨 → +3 gloire de la dynastie. Les restes de ressources ne sont plus perdus."
+  "🗺️ La carte est plus lisible : les bâtiments identiques de même niveau fusionnent en une icône avec un compteur (×2, ×3…), les bâtiments ont plus de place et la densité s'adapte à la taille du royaume.",
+  "🔍 Les noms des bâtiments n'apparaissent qu'en zoomant, les étiquettes de quartiers qu'en dézoomant – ils ne se chevauchent plus."
  ],
  "notes_es": [
-  "📜 Nuevo calendario de paquetes en la campaña: I Gremio · II Eventos reales · III Bosques oscuros · IV Magia · V Ejército + Puerto · VI Héroes + Norte · VII Eventos · VIII Edificios + Enemigos · IX Reliquias. El capítulo X ya no tiene solo enemigos en el mazo.",
-  "🧭 Más allá de las fronteras: cuando el mazo está vacío, por 4🪙 traes un edificio o mercader nuevo de tus paquetes (sin jefes, como mucho 2 iguales).",
-  "⚔️ Segundo ataque: a un enemigo con el que ya luchaste esta ronda puedes atacarlo otra vez; cuesta 6⚔️ extra.",
-  "🧱 Constructores del castillo (ventana Mapa): una vez por ronda 5🪵 + 5🪨 → +3 gloria de la dinastía. Los recursos sobrantes ya no se pierden."
+  "🗺️ El mapa es más claro: los edificios iguales del mismo nivel se agrupan en un icono con número (×2, ×3…), los edificios tienen más espacio y la densidad se adapta al tamaño del reino.",
+  "🔍 Los nombres de los edificios aparecen solo al acercar y las etiquetas de barrios solo al alejar: ya no se solapan."
  ],
  "notes_uk": [
-  "📜 Новий розклад наборів у кампанії: I Гільдія · II Королівські події · III Темні хащі · IV Магія · V Військо + Порт · VI Герої + Північ · VII Події · VIII Споруди + Вороги · IX Реліквії. У розділі X в колоді вже не лише вороги.",
-  "🧭 Похід за кордон: коли колода порожня, за 4🪙 приведеш нову будівлю або купця з наявних наборів (без босів, щонайбільше 2 однакові).",
-  "⚔️ Друга атака: ворога, з яким ти вже бився в раунді, можна атакувати ще раз – коштує 6⚔️ додатково.",
-  "🧱 Будівничі замку (вікно Мапа): раз за раунд 5🪵 + 5🪨 → +3 слави династії. Залишки ресурсів більше не пропадають."
+  "🗺️ Мапа зрозуміліша: однакові будівлі одного рівня об'єднуються в одну іконку з кількістю (×2, ×3…), будівлі мають більше місця, а щільність підлаштовується під розмір королівства.",
+  "🔍 Назви будівель з'являються лише при наближенні, підписи кварталів – лише при віддаленні, тож вони більше не перекриваються."
  ],
  "notes_hu": [
-  "📜 Új csomagbeosztás a hadjáratban: I Céh · II Királyi események · III Sötét rengeteg · IV Mágia · V Hadsereg + Kikötő · VI Hősök + Észak · VII Események · VIII Épületek + Ellenségek · IX Ereklyék. A X. fejezetben már nem csak ellenségek vannak a pakliban.",
-  "🧭 Határon túli expedíció: ha üres a pakli, 4🪙-ért új épületet vagy kereskedőt hozol a meglévő csomagokból (főellenség nélkül, legfeljebb 2 egyforma).",
-  "⚔️ Második támadás: azt az ellenséget, akivel ebben a körben már harcoltál, még egyszer megtámadhatod – 6⚔️-val többe kerül.",
-  "🧱 Várépítők (Térkép ablak): körönként egyszer 5🪵 + 5🪨 → +3 dinasztikus dicsőség. A maradék nyersanyag már nem vész kárba."
+  "🗺️ Áttekinthetőbb a térkép: az azonos szintű egyforma épületek egy ikonná állnak össze darabszámmal (×2, ×3…), az épületeknek több hely jut, és a sűrűség a királyság méretéhez igazodik.",
+  "🔍 Az épületnevek csak nagyításkor, a negyedcímkék csak kicsinyítéskor látszanak – nem takarják egymást."
  ],
  "notes_sv": [
-  "📜 Nytt paketschema i kampanjen: I Gillet · II Kungliga händelser · III Mörka skogar · IV Magi · V Armé + Hamn · VI Hjältar + Norden · VII Händelser · VIII Byggnader + Fiender · IX Reliker. Kapitel X har inte längre bara fiender i leken.",
-  "🧭 Bortom gränserna: när leken är tom hämtar du för 4🪙 en ny byggnad eller köpman ur dina paket (inga bossar, högst 2 likadana).",
-  "⚔️ Andra anfallet: en fiende du redan stridit mot i omgången kan anfallas en gång till – kostar 6⚔️ extra.",
-  "🧱 Borgbyggare (fönstret Karta): en gång per omgång 5🪵 + 5🪨 → +3 dynastiära. Överblivna resurser går inte längre förlorade."
+  "🗺️ Kartan är tydligare: likadana byggnader på samma nivå slås ihop till en ikon med antal (×2, ×3…), byggnaderna får mer plats och tätheten anpassas efter rikets storlek.",
+  "🔍 Byggnadsnamn syns först när du zoomar in, stadsdelsskyltar bara när du zoomar ut – de överlappar inte längre."
  ]
 }
