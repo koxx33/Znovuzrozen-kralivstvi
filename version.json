@@ -1,39 +1,39 @@
 {
- "version": "0.16.4",
+ "version": "0.16.5",
  "notes": [
-  "⏳ Oprava: kolo, ve kterém dokončíš kapitolu, se do další už nepočítá. Kapitola I–V trvá aspoň 2 celá kola, Válka o korunu (VI–X) aspoň 3.",
-  "🏆 Cíl slávy kapitol roste s říší: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ Ilustrace se po spuštění s internetem stáhnou do telefonu všechny najednou (asi 35 MB, jednou za verzi). Hra je pak ukáže i bez připojení – dřív jen ty, které už jednou viděla.",
+  "🎨 Když obrázek chybí, hra místo prázdného okénka nakreslí původní kresbu."
  ],
  "notes_en": [
-  "⏳ Fix: the round in which you finish a chapter no longer counts toward the next one. Chapters I–V last at least 2 full rounds, the War for the Crown (VI–X) at least 3.",
-  "🏆 The chapters' glory goal grows with the kingdom: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ When the game starts online, all illustrations download to the phone at once (about 35 MB, once per version). The game then shows them even offline – before, only the ones it had already displayed.",
+  "🎨 If a picture is missing, the game draws the original drawing instead of an empty frame."
  ],
  "notes_de": [
-  "⏳ Korrektur: Die Runde, in der du ein Kapitel beendest, zählt nicht mehr zum nächsten. Kapitel I–V dauern mindestens 2 volle Runden, der Krieg um die Krone (VI–X) mindestens 3.",
-  "🏆 Das Ruhmesziel der Kapitel wächst mit dem Reich: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ Beim Start mit Internet werden alle Illustrationen auf einmal aufs Handy geladen (etwa 35 MB, einmal pro Version). Danach zeigt das Spiel sie auch offline – bisher nur die schon einmal gezeigten.",
+  "🎨 Fehlt ein Bild, zeichnet das Spiel statt eines leeren Rahmens die ursprüngliche Zeichnung."
  ],
  "notes_pl": [
-  "⏳ Poprawka: runda, w której kończysz rozdział, nie liczy się już do następnego. Rozdziały I–V trwają co najmniej 2 pełne rundy, Wojna o koronę (VI–X) co najmniej 3.",
-  "🏆 Cel chwały rozdziałów rośnie wraz z królestwem: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ Po uruchomieniu z internetem wszystkie ilustracje pobiorą się na telefon naraz (ok. 35 MB, raz na wersję). Gra pokaże je potem także bez połączenia – wcześniej tylko te, które już raz wyświetliła.",
+  "🎨 Gdy brakuje obrazka, gra zamiast pustego okienka narysuje pierwotny rysunek."
  ],
  "notes_fr": [
-  "⏳ Correctif : la manche où tu termines un chapitre ne compte plus pour le suivant. Les chapitres I–V durent au moins 2 manches complètes, la Guerre pour la couronne (VI–X) au moins 3.",
-  "🏆 L'objectif de gloire des chapitres grandit avec le royaume : 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ Au lancement avec internet, toutes les illustrations sont téléchargées sur le téléphone d'un coup (environ 35 Mo, une fois par version). Le jeu les affiche ensuite même hors ligne – avant, seulement celles déjà vues.",
+  "🎨 Si une image manque, le jeu dessine le dessin d'origine au lieu d'un cadre vide."
  ],
  "notes_es": [
-  "⏳ Corrección: la ronda en la que terminas un capítulo ya no cuenta para el siguiente. Los capítulos I–V duran al menos 2 rondas completas, la Guerra por la corona (VI–X) al menos 3.",
-  "🏆 El objetivo de gloria de los capítulos crece con el reino: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ Al iniciar con internet, todas las ilustraciones se descargan al teléfono de una vez (unos 35 MB, una vez por versión). Luego el juego las muestra también sin conexión; antes, solo las ya vistas.",
+  "🎨 Si falta una imagen, el juego dibuja el dibujo original en lugar de un marco vacío."
  ],
  "notes_uk": [
-  "⏳ Виправлення: раунд, у якому завершуєш розділ, більше не зараховується до наступного. Розділи I–V тривають щонайменше 2 повні раунди, Війна за корону (VI–X) – щонайменше 3.",
-  "🏆 Ціль слави розділів зростає разом із королівством: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ Під час запуску з інтернетом усі ілюстрації завантажуються на телефон одразу (близько 35 МБ, раз на версію). Потім гра показує їх і без мережі – раніше лише ті, що вже бачила.",
+  "🎨 Якщо зображення бракує, гра замість порожньої рамки намалює початковий малюнок."
  ],
  "notes_hu": [
-  "⏳ Javítás: az a kör, amelyben befejezel egy fejezetet, már nem számít bele a következőbe. Az I–V. fejezet legalább 2 teljes körig tart, a Háború a koronáért (VI–X) legalább 3-ig.",
-  "🏆 A fejezetek dicsőségcélja a királysággal együtt nő: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ Internettel indítva az összes illusztráció egyszerre letöltődik a telefonra (kb. 35 MB, verziónként egyszer). A játék ezután offline is mutatja őket – korábban csak a már egyszer látottakat.",
+  "🎨 Ha egy kép hiányzik, a játék üres keret helyett az eredeti rajzot rajzolja ki."
  ],
  "notes_sv": [
-  "⏳ Rättelse: omgången då du avslutar ett kapitel räknas inte längre till nästa. Kapitel I–V varar minst 2 hela omgångar, Kriget om kronan (VI–X) minst 3.",
-  "🏆 Kapitlens äramål växer med riket: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400."
+  "🖼️ När spelet startas med internet laddas alla illustrationer ner till telefonen på en gång (cirka 35 MB, en gång per version). Sedan visar spelet dem även offline – tidigare bara de som redan visats.",
+  "🎨 Saknas en bild ritar spelet den ursprungliga teckningen i stället för en tom ram."
  ]
 }

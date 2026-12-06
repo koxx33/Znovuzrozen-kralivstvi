@@ -1,4 +1,4 @@
-# 👑 Znovuzrození království v0.16.4
+# 👑 Znovuzrození království v0.16.5
 
 Komiksová legacy karetní hra v jednom HTML souboru. Obnov zchudlé království,
 vylepšuj kreslené karty, lep trvalé pečetě, plň deset kapitol kampaně a vyhraj Válku o korunu.
@@ -28,9 +28,9 @@ Nainstalovaná hra novou verzi sama najde, ukáže co je nového a nainstaluje j
 Kreslené obrázky karet, událostí, ikony a mapa jsou ve složce `obrazky/` (WebP), která se nahrává **jen jednou**
 a do dalších verzí se už nepřidává. Když složka chybí, hra kreslí obrázky jako dřív.
 
-## Novinky ve verzi 0.16.4
-- ⏳ Oprava: kolo, ve kterém dokončíš kapitolu, se do další už nepočítá. Kapitola I–V trvá aspoň 2 celá kola, Válka o korunu (VI–X) aspoň 3.
-- 🏆 Cíl slávy kapitol roste s říší: 10 · 20 · 35 · 55 · 80 · 120 · 170 · 230 · 300 · 400.
+## Novinky ve verzi 0.16.5
+- 🖼️ Ilustrace se po spuštění s internetem stáhnou do telefonu všechny najednou (asi 35 MB, jednou za verzi). Hra je pak ukáže i bez připojení – dřív jen ty, které už jednou viděla.
+- 🎨 Když obrázek chybí, hra místo prázdného okénka nakreslí původní kresbu.
 
 ## Soubory
 | Soubor | K čemu je |
