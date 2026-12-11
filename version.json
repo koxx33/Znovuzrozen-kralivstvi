@@ -1,30 +1,39 @@
 {
- "version": "0.17.4",
+ "version": "0.17.5",
  "notes": [
-  "🎨 Síň slávy a hlavní menu mají nové ikony: záložky Kampaně, Denní, Rychlá, Hádanky, Volná a Úspěchy, dlaždice Kampaň, Celá obrazovka a Novinky."
+  "📱 Přenos profilu mezi telefony (Menu → Přenos profilu): jeden soubor se vším – kampaň, volná hra, Síň slávy, úspěchy, sbírka i nastavení.",
+  "🔀 Na druhém telefonu profil buď sloučíš (rekordy a úspěchy z obou telefonů se spojí, zůstane lepší výsledek), nebo telefon úplně nahradíš kopií."
  ],
  "notes_en": [
-  "🎨 The Hall of Fame and the main menu have new icons: the Campaigns, Daily, Quick, Puzzles, Free and Achievements tabs and the Campaign, Full screen and News tiles."
+  "📱 Profile transfer between phones (Menu → Profile transfer): one file with everything – campaign, free play, Hall of Fame, achievements, collection and settings.",
+  "🔀 On the other phone you either merge the profile (records and achievements from both phones are combined, the better result stays) or replace the phone with a copy."
  ],
  "notes_de": [
-  "🎨 Ruhmeshalle und Hauptmenü haben neue Symbole: die Tabs Kampagnen, Täglich, Schnell, Rätsel, Frei und Erfolge sowie die Kacheln Kampagne, Vollbild und Neuigkeiten."
+  "📱 Profilübertragung zwischen Handys (Menü → Profilübertragung): eine Datei mit allem – Kampagne, freies Spiel, Ruhmeshalle, Erfolge, Sammlung und Einstellungen.",
+  "🔀 Auf dem anderen Handy führst du das Profil zusammen (Rekorde und Erfolge beider Handys werden vereint, das bessere Ergebnis bleibt) oder ersetzt das Handy durch eine Kopie."
  ],
  "notes_pl": [
-  "🎨 Galeria sław i menu główne mają nowe ikony: zakładki Kampanie, Dzienne, Szybka, Zagadki, Wolna i Osiągnięcia oraz kafelki Kampania, Pełny ekran i Nowości."
+  "📱 Przeniesienie profilu między telefonami (Menu → Przeniesienie profilu): jeden plik ze wszystkim – kampania, wolna gra, Galeria sław, osiągnięcia, kolekcja i ustawienia.",
+  "🔀 Na drugim telefonie profil scalisz (rekordy i osiągnięcia z obu telefonów się połączą, zostanie lepszy wynik) albo zastąpisz telefon kopią."
  ],
  "notes_fr": [
-  "🎨 Le Panthéon et le menu principal ont de nouvelles icônes : onglets Campagnes, Quotidien, Rapide, Énigmes, Libre et Succès, et tuiles Campagne, Plein écran et Nouveautés."
+  "📱 Transfert du profil entre téléphones (Menu → Transfert du profil) : un seul fichier avec tout – campagne, partie libre, Panthéon, succès, collection et réglages.",
+  "🔀 Sur l'autre téléphone, tu fusionnes le profil (records et succès des deux téléphones réunis, le meilleur reste) ou tu remplaces le téléphone par une copie."
  ],
  "notes_es": [
-  "🎨 El Salón de la fama y el menú principal tienen iconos nuevos: pestañas Campañas, Diario, Rápida, Acertijos, Libre y Logros, y fichas Campaña, Pantalla completa y Novedades."
+  "📱 Transferir perfil entre teléfonos (Menú → Transferir perfil): un archivo con todo: campaña, juego libre, Salón de la fama, logros, colección y ajustes.",
+  "🔀 En el otro teléfono combinas el perfil (récords y logros de ambos se unen y queda el mejor resultado) o reemplazas el teléfono por una copia."
  ],
  "notes_uk": [
-  "🎨 Зала слави й головне меню мають нові іконки: вкладки Кампанії, Щоденна, Швидка, Головоломки, Вільна й Досягнення та плитки Кампанія, Повний екран і Новини."
+  "📱 Перенесення профілю між телефонами (Меню → Перенесення профілю): один файл з усім – кампанія, вільна гра, Зала слави, досягнення, колекція й налаштування.",
+  "🔀 На іншому телефоні профіль об'єднаєш (рекорди й досягнення обох телефонів поєднаються, лишиться кращий результат) або заміниш телефон копією."
  ],
  "notes_hu": [
-  "🎨 A Dicsőségcsarnok és a főmenü új ikonokat kapott: Hadjáratok, Napi, Gyors, Rejtvények, Szabad és Eredmények fülek, valamint a Hadjárat, Teljes képernyő és Újdonságok csempék."
+  "📱 Profil átvitele telefonok között (Menü → Profil átvitele): egy fájl mindennel – hadjárat, szabad játék, Dicsőségcsarnok, eredmények, gyűjtemény és beállítások.",
+  "🔀 A másik telefonon egyesíted a profilt (a két telefon rekordjai és eredményei összeadódnak, a jobb marad), vagy lecseréled a telefont egy másolatra."
  ],
  "notes_sv": [
-  "🎨 Ärans hall och huvudmenyn har nya ikoner: flikarna Kampanjer, Dagens, Snabb, Gåtor, Fritt och Prestationer samt rutorna Kampanj, Helskärm och Nyheter."
+  "📱 Profilöverföring mellan telefoner (Meny → Profilöverföring): en fil med allt – kampanj, fritt spel, Ärans hall, prestationer, samling och inställningar.",
+  "🔀 På den andra telefonen slår du ihop profilen (rekord och prestationer från båda förenas, det bästa behålls) eller ersätter telefonen med en kopia."
  ]
 }
