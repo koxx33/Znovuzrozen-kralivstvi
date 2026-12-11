@@ -1,39 +1,30 @@
 {
- "version": "0.17.3",
+ "version": "0.17.4",
  "notes": [
-  "🎨 Do hry jsou zapojené tvé další ikony: 19 postav u zakázek, typy karet (stavba, obchodník, událost, nepřítel), čtyři oblasti, taktiky v boji a tlačítka (Kampaň, Aktivovat vše, Objevit, Další kolo, Zpět, celá obrazovka, menu).",
-  "🔹 Další ikony místo emoji: zakázky, úspěchy, životy, koruna, karty, uložení, zima, karavana, diplomacie, sbírka, pravidla, zvuk, jazyk, aktualizace a trvalé karty."
+  "🎨 Síň slávy a hlavní menu mají nové ikony: záložky Kampaně, Denní, Rychlá, Hádanky, Volná a Úspěchy, dlaždice Kampaň, Celá obrazovka a Novinky."
  ],
  "notes_en": [
-  "🎨 More of your icons are now in the game: 19 characters on commissions, card types (building, merchant, event, enemy), the four regions, battle tactics and buttons (Campaign, Activate all, Explore, Next round, Undo, full screen, menu).",
-  "🔹 More icons instead of emoji: commissions, achievements, lives, crown, cards, saving, winter, caravan, diplomacy, collection, rules, sound, language, updates and permanent cards."
+  "🎨 The Hall of Fame and the main menu have new icons: the Campaigns, Daily, Quick, Puzzles, Free and Achievements tabs and the Campaign, Full screen and News tiles."
  ],
  "notes_de": [
-  "🎨 Weitere deiner Symbole sind im Spiel: 19 Figuren bei den Aufträgen, Kartentypen (Gebäude, Händler, Ereignis, Feind), die vier Regionen, Kampftaktiken und Tasten (Kampagne, Alles aktivieren, Erkunden, Nächste Runde, Zurück, Vollbild, Menü).",
-  "🔹 Weitere Symbole statt Emoji: Aufträge, Erfolge, Leben, Krone, Karten, Speichern, Winter, Karawane, Diplomatie, Sammlung, Regeln, Ton, Sprache, Updates und Dauerkarten."
+  "🎨 Ruhmeshalle und Hauptmenü haben neue Symbole: die Tabs Kampagnen, Täglich, Schnell, Rätsel, Frei und Erfolge sowie die Kacheln Kampagne, Vollbild und Neuigkeiten."
  ],
  "notes_pl": [
-  "🎨 W grze są kolejne twoje ikony: 19 postaci przy zleceniach, typy kart (budynek, kupiec, wydarzenie, wróg), cztery regiony, taktyki w walce i przyciski (Kampania, Aktywuj wszystko, Odkryj, Następna runda, Cofnij, pełny ekran, menu).",
-  "🔹 Kolejne ikony zamiast emoji: zlecenia, osiągnięcia, życia, korona, karty, zapis, zima, karawana, dyplomacja, kolekcja, zasady, dźwięk, język, aktualizacje i karty stałe."
+  "🎨 Galeria sław i menu główne mają nowe ikony: zakładki Kampanie, Dzienne, Szybka, Zagadki, Wolna i Osiągnięcia oraz kafelki Kampania, Pełny ekran i Nowości."
  ],
  "notes_fr": [
-  "🎨 D'autres de tes icônes sont dans le jeu : 19 personnages des commandes, types de cartes (bâtiment, marchand, événement, ennemi), les quatre régions, tactiques de combat et boutons (Campagne, Tout activer, Explorer, Manche suivante, Annuler, plein écran, menu).",
-  "🔹 D'autres icônes à la place des emoji : commandes, succès, vies, couronne, cartes, sauvegarde, hiver, caravane, diplomatie, collection, règles, son, langue, mises à jour et cartes permanentes."
+  "🎨 Le Panthéon et le menu principal ont de nouvelles icônes : onglets Campagnes, Quotidien, Rapide, Énigmes, Libre et Succès, et tuiles Campagne, Plein écran et Nouveautés."
  ],
  "notes_es": [
-  "🎨 Más de tus iconos ya están en el juego: 19 personajes de los encargos, tipos de carta (edificio, mercader, evento, enemigo), las cuatro regiones, tácticas de combate y botones (Campaña, Activar todo, Explorar, Siguiente ronda, Deshacer, pantalla completa, menú).",
-  "🔹 Más iconos en lugar de emoji: encargos, logros, vidas, corona, cartas, guardar, invierno, caravana, diplomacia, colección, reglas, sonido, idioma, actualizaciones y cartas permanentes."
+  "🎨 El Salón de la fama y el menú principal tienen iconos nuevos: pestañas Campañas, Diario, Rápida, Acertijos, Libre y Logros, y fichas Campaña, Pantalla completa y Novedades."
  ],
  "notes_uk": [
-  "🎨 У грі тепер більше твоїх іконок: 19 персонажів у замовленнях, типи карт (будівля, купець, подія, ворог), чотири області, тактики в бою та кнопки (Кампанія, Активувати все, Відкрити, Наступний раунд, Назад, повний екран, меню).",
-  "🔹 Ще іконки замість емодзі: замовлення, досягнення, життя, корона, карти, збереження, зима, караван, дипломатія, колекція, правила, звук, мова, оновлення та постійні карти."
+  "🎨 Зала слави й головне меню мають нові іконки: вкладки Кампанії, Щоденна, Швидка, Головоломки, Вільна й Досягнення та плитки Кампанія, Повний екран і Новини."
  ],
  "notes_hu": [
-  "🎨 Újabb ikonjaid kerültek a játékba: 19 szereplő a megbízásoknál, kártyatípusok (épület, kereskedő, esemény, ellenség), a négy terület, harci taktikák és gombok (Hadjárat, Mindent aktivál, Felfedezés, Következő kör, Vissza, teljes képernyő, menü).",
-  "🔹 További ikonok emoji helyett: megbízások, eredmények, életek, korona, kártyák, mentés, tél, karaván, diplomácia, gyűjtemény, szabályok, hang, nyelv, frissítések és állandó kártyák."
+  "🎨 A Dicsőségcsarnok és a főmenü új ikonokat kapott: Hadjáratok, Napi, Gyors, Rejtvények, Szabad és Eredmények fülek, valamint a Hadjárat, Teljes képernyő és Újdonságok csempék."
  ],
  "notes_sv": [
-  "🎨 Fler av dina ikoner finns nu i spelet: 19 figurer vid uppdragen, korttyper (byggnad, köpman, händelse, fiende), de fyra regionerna, stridstaktiker och knappar (Kampanj, Aktivera alla, Utforska, Nästa omgång, Ångra, helskärm, meny).",
-  "🔹 Fler ikoner i stället för emoji: uppdrag, prestationer, liv, krona, kort, spara, vinter, karavan, diplomati, samling, regler, ljud, språk, uppdateringar och permanenta kort."
+  "🎨 Ärans hall och huvudmenyn har nya ikoner: flikarna Kampanjer, Dagens, Snabb, Gåtor, Fritt och Prestationer samt rutorna Kampanj, Helskärm och Nyheter."
  ]
 }
