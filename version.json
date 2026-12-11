@@ -1,39 +1,39 @@
 {
- "version": "0.17.2",
+ "version": "0.17.3",
  "notes": [
-  "🎨 Nové ilustrace událostí: Sněhová vánice, Vlčí stopy a Dar nového věku.",
-  "🔹 Nové ikony: hrad, údržba, žold, věk, výprava, stavitelé, balíčky, katastrofa a dlaždice režimů v hlavním menu."
+  "🎨 Do hry jsou zapojené tvé další ikony: 19 postav u zakázek, typy karet (stavba, obchodník, událost, nepřítel), čtyři oblasti, taktiky v boji a tlačítka (Kampaň, Aktivovat vše, Objevit, Další kolo, Zpět, celá obrazovka, menu).",
+  "🔹 Další ikony místo emoji: zakázky, úspěchy, životy, koruna, karty, uložení, zima, karavana, diplomacie, sbírka, pravidla, zvuk, jazyk, aktualizace a trvalé karty."
  ],
  "notes_en": [
-  "🎨 New event illustrations: Snow Blizzard, Wolf Tracks and Gift of the New Age.",
-  "🔹 New icons: castle, upkeep, soldiers' pay, age, expedition, builders, packs, catastrophe and the mode tiles in the main menu."
+  "🎨 More of your icons are now in the game: 19 characters on commissions, card types (building, merchant, event, enemy), the four regions, battle tactics and buttons (Campaign, Activate all, Explore, Next round, Undo, full screen, menu).",
+  "🔹 More icons instead of emoji: commissions, achievements, lives, crown, cards, saving, winter, caravan, diplomacy, collection, rules, sound, language, updates and permanent cards."
  ],
  "notes_de": [
-  "🎨 Neue Ereignisillustrationen: Schneesturm, Wolfsspuren und Geschenk des neuen Zeitalters.",
-  "🔹 Neue Symbole: Burg, Unterhalt, Sold, Zeitalter, Expedition, Baumeister, Pakete, Katastrophe und die Modus-Kacheln im Hauptmenü."
+  "🎨 Weitere deiner Symbole sind im Spiel: 19 Figuren bei den Aufträgen, Kartentypen (Gebäude, Händler, Ereignis, Feind), die vier Regionen, Kampftaktiken und Tasten (Kampagne, Alles aktivieren, Erkunden, Nächste Runde, Zurück, Vollbild, Menü).",
+  "🔹 Weitere Symbole statt Emoji: Aufträge, Erfolge, Leben, Krone, Karten, Speichern, Winter, Karawane, Diplomatie, Sammlung, Regeln, Ton, Sprache, Updates und Dauerkarten."
  ],
  "notes_pl": [
-  "🎨 Nowe ilustracje wydarzeń: Zamieć śnieżna, Wilcze ślady i Dar nowej epoki.",
-  "🔹 Nowe ikony: zamek, utrzymanie, żołd, epoka, wyprawa, budowniczowie, pakiety, katastrofa i kafelki trybów w menu głównym."
+  "🎨 W grze są kolejne twoje ikony: 19 postaci przy zleceniach, typy kart (budynek, kupiec, wydarzenie, wróg), cztery regiony, taktyki w walce i przyciski (Kampania, Aktywuj wszystko, Odkryj, Następna runda, Cofnij, pełny ekran, menu).",
+  "🔹 Kolejne ikony zamiast emoji: zlecenia, osiągnięcia, życia, korona, karty, zapis, zima, karawana, dyplomacja, kolekcja, zasady, dźwięk, język, aktualizacje i karty stałe."
  ],
  "notes_fr": [
-  "🎨 Nouvelles illustrations d'événements : Tempête de neige, Traces de loups et Don du nouvel âge.",
-  "🔹 Nouvelles icônes : château, entretien, solde, âge, expédition, bâtisseurs, paquets, catastrophe et tuiles des modes dans le menu principal."
+  "🎨 D'autres de tes icônes sont dans le jeu : 19 personnages des commandes, types de cartes (bâtiment, marchand, événement, ennemi), les quatre régions, tactiques de combat et boutons (Campagne, Tout activer, Explorer, Manche suivante, Annuler, plein écran, menu).",
+  "🔹 D'autres icônes à la place des emoji : commandes, succès, vies, couronne, cartes, sauvegarde, hiver, caravane, diplomatie, collection, règles, son, langue, mises à jour et cartes permanentes."
  ],
  "notes_es": [
-  "🎨 Nuevas ilustraciones de eventos: Ventisca, Huellas de lobo y Regalo de la nueva era.",
-  "🔹 Nuevos iconos: castillo, mantenimiento, soldada, era, expedición, constructores, paquetes, catástrofe y las fichas de modos del menú principal."
+  "🎨 Más de tus iconos ya están en el juego: 19 personajes de los encargos, tipos de carta (edificio, mercader, evento, enemigo), las cuatro regiones, tácticas de combate y botones (Campaña, Activar todo, Explorar, Siguiente ronda, Deshacer, pantalla completa, menú).",
+  "🔹 Más iconos en lugar de emoji: encargos, logros, vidas, corona, cartas, guardar, invierno, caravana, diplomacia, colección, reglas, sonido, idioma, actualizaciones y cartas permanentes."
  ],
  "notes_uk": [
-  "🎨 Нові ілюстрації подій: Хуртовина, Вовчі сліди і Дар нової епохи.",
-  "🔹 Нові іконки: замок, утримання, платня, епоха, похід, будівничі, набори, катастрофа і плитки режимів у головному меню."
+  "🎨 У грі тепер більше твоїх іконок: 19 персонажів у замовленнях, типи карт (будівля, купець, подія, ворог), чотири області, тактики в бою та кнопки (Кампанія, Активувати все, Відкрити, Наступний раунд, Назад, повний екран, меню).",
+  "🔹 Ще іконки замість емодзі: замовлення, досягнення, життя, корона, карти, збереження, зима, караван, дипломатія, колекція, правила, звук, мова, оновлення та постійні карти."
  ],
  "notes_hu": [
-  "🎨 Új eseményillusztrációk: Hóvihar, Farkasnyomok és Az új kor ajándéka.",
-  "🔹 Új ikonok: vár, fenntartás, zsold, kor, expedíció, építők, csomagok, katasztrófa és a módok csempéi a főmenüben."
+  "🎨 Újabb ikonjaid kerültek a játékba: 19 szereplő a megbízásoknál, kártyatípusok (épület, kereskedő, esemény, ellenség), a négy terület, harci taktikák és gombok (Hadjárat, Mindent aktivál, Felfedezés, Következő kör, Vissza, teljes képernyő, menü).",
+  "🔹 További ikonok emoji helyett: megbízások, eredmények, életek, korona, kártyák, mentés, tél, karaván, diplomácia, gyűjtemény, szabályok, hang, nyelv, frissítések és állandó kártyák."
  ],
  "notes_sv": [
-  "🎨 Nya händelseillustrationer: Snöstorm, Vargspår och Den nya epokens gåva.",
-  "🔹 Nya ikoner: borg, underhåll, sold, epok, expedition, byggare, paket, katastrof och lägesrutorna i huvudmenyn."
+  "🎨 Fler av dina ikoner finns nu i spelet: 19 figurer vid uppdragen, korttyper (byggnad, köpman, händelse, fiende), de fyra regionerna, stridstaktiker och knappar (Kampanj, Aktivera alla, Utforska, Nästa omgång, Ångra, helskärm, meny).",
+  "🔹 Fler ikoner i stället för emoji: uppdrag, prestationer, liv, krona, kort, spara, vinter, karavan, diplomati, samling, regler, ljud, språk, uppdateringar och permanenta kort."
  ]
 }
