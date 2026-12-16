@@ -1,39 +1,39 @@
 {
- "version": "0.17.6",
+ "version": "0.17.7",
  "notes": [
-  "📶 Opravena hra bez internetu: nedokončená aktualizace nebo jiná hra ze stejné stránky (Střelené kachny) mohly smazat offline soubory. Hra se teď po každém otevření s internetem sama znovu připraví na offline a ilustrace si zkontroluje a dostáhne.",
-  "🔒 Hra požádá telefon o trvalé úložiště, aby data a offline soubory nemazal, když dochází místo."
+  "🎨 Další nové ikony ve hře: kapitola, oblasti, obsazená budova, použitá karta, lze vylepšit, stačí síla na porážku, políčka, roztrhání, krize, obchodní stezky, události, slavnosti, volba produkce, Automa a vypnutí hry.",
+  "😊 Pod kampaní teď obličej ukáže, jestli tě další kolo bude stát slávu (zamračený), nebo ne (usměvavý)."
  ],
  "notes_en": [
-  "📶 Offline play fixed: an unfinished update or another game on the same site (Střelené kachny) could delete the offline files. The game now prepares itself for offline again every time it's opened online, and checks and re-downloads the illustrations.",
-  "🔒 The game asks the phone for persistent storage so data and offline files aren't deleted when space runs low."
+  "🎨 More new icons in the game: chapter, regions, occupied building, used card, can be upgraded, enough strength to defeat, boxes, tearing up, crisis, trade routes, events, festivities, production choice, Automa and quitting the game.",
+  "😊 Under the campaign, a face now shows whether the next round will cost you fame (frowning) or not (smiling)."
  ],
  "notes_de": [
-  "📶 Offline-Spiel repariert: Ein unvollständiges Update oder ein anderes Spiel auf derselben Seite (Střelené kachny) konnte die Offline-Dateien löschen. Jetzt bereitet sich das Spiel bei jedem Öffnen mit Internet wieder für offline vor und lädt fehlende Illustrationen nach.",
-  "🔒 Das Spiel bittet das Handy um dauerhaften Speicher, damit Daten und Offline-Dateien bei Platzmangel nicht gelöscht werden."
+  "🎨 Weitere neue Symbole im Spiel: Kapitel, Regionen, besetztes Gebäude, benutzte Karte, verbesserbar, genug Stärke zum Sieg, Kästchen, Zerreißen, Krise, Handelswege, Ereignisse, Feste, Produktionswahl, Automa und Spiel beenden.",
+  "😊 Unter der Kampagne zeigt jetzt ein Gesicht, ob dich die nächste Runde Ruhm kostet (grimmig) oder nicht (lächelnd)."
  ],
  "notes_pl": [
-  "📶 Naprawiono grę bez internetu: niedokończona aktualizacja lub inna gra z tej samej strony (Střelené kachny) mogły usunąć pliki offline. Teraz gra po każdym otwarciu z internetem sama znów przygotuje się do trybu offline i dociągnie ilustracje.",
-  "🔒 Gra prosi telefon o trwałe miejsce, żeby dane i pliki offline nie znikały przy braku miejsca."
+  "🎨 Kolejne nowe ikony w grze: rozdział, krainy, zajęty budynek, użyta karta, można ulepszyć, dość siły na pokonanie, pola, darcie, kryzys, szlaki handlowe, wydarzenia, festyn, wybór produkcji, Automa i wyłączenie gry.",
+  "😊 Pod kampanią buźka pokazuje teraz, czy następna runda będzie cię kosztować sławę (zachmurzona), czy nie (uśmiechnięta)."
  ],
  "notes_fr": [
-  "📶 Jeu hors ligne corrigé : une mise à jour inachevée ou un autre jeu du même site (Střelené kachny) pouvaient effacer les fichiers hors ligne. Désormais, le jeu se prépare de nouveau au hors-ligne à chaque ouverture avec internet et retélécharge les illustrations manquantes.",
-  "🔒 Le jeu demande au téléphone un stockage persistant pour que les données et fichiers hors ligne ne soient pas effacés en cas de manque de place."
+  "🎨 Encore de nouvelles icônes : chapitre, régions, bâtiment occupé, carte utilisée, améliorable, assez de force pour vaincre, cases, déchirer, crise, routes commerciales, événements, fêtes, choix de production, Automa et quitter le jeu.",
+  "😊 Sous la campagne, un visage montre maintenant si le prochain tour te coûtera de la gloire (renfrogné) ou non (souriant)."
  ],
  "notes_es": [
-  "📶 Juego sin conexión arreglado: una actualización sin terminar u otro juego del mismo sitio (Střelené kachny) podían borrar los archivos sin conexión. Ahora el juego se vuelve a preparar para jugar sin conexión cada vez que se abre con internet y descarga las ilustraciones que falten.",
-  "🔒 El juego pide al teléfono almacenamiento persistente para que los datos y archivos sin conexión no se borren cuando falte espacio."
+  "🎨 Más iconos nuevos en el juego: capítulo, regiones, edificio ocupado, carta usada, se puede mejorar, fuerza suficiente para vencer, casillas, romper, crisis, rutas comerciales, eventos, fiestas, elección de producción, Automa y salir del juego.",
+  "😊 Bajo la campaña, una cara muestra ahora si la siguiente ronda te costará fama (enfadada) o no (sonriente)."
  ],
  "notes_uk": [
-  "📶 Виправлено гру без інтернету: незавершене оновлення або інша гра з того ж сайту (Střelené kachny) могли видалити офлайн-файли. Тепер гра після кожного відкриття з інтернетом сама знову готується до офлайну й докачує ілюстрації.",
-  "🔒 Гра просить телефон про постійне сховище, щоб дані та офлайн-файли не видалялися, коли бракує місця."
+  "🎨 Ще нові іконки у грі: розділ, краї, зайнята будівля, використана карта, можна покращити, досить сили на перемогу, клітинки, розірвати, криза, торгові шляхи, події, свята, вибір виробництва, Automa та вимкнення гри.",
+  "😊 Під кампанією обличчя тепер показує, чи наступний раунд коштуватиме тобі слави (насуплене), чи ні (усміхнене)."
  ],
  "notes_hu": [
-  "📶 Javítva az internet nélküli játék: egy befejezetlen frissítés vagy egy másik játék ugyanarról az oldalról (Střelené kachny) törölhette az offline fájlokat. Most a játék minden internetes megnyitáskor újra felkészül az offline játékra, és letölti a hiányzó illusztrációkat.",
-  "🔒 A játék tartós tárhelyet kér a telefontól, hogy helyhiánykor se törlődjenek az adatok és az offline fájlok."
+  "🎨 Újabb ikonok a játékban: fejezet, vidékek, elfoglalt épület, használt kártya, fejleszthető, elég erő a győzelemhez, mezők, széttépés, válság, kereskedelmi utak, események, ünnepségek, termelés választása, Automa és kilépés.",
+  "😊 A hadjárat alatt egy arc mutatja, hogy a következő kör hírnévbe kerül-e (morcos) vagy sem (mosolygó)."
  ],
  "notes_sv": [
-  "📶 Offlinespel lagat: en ofullständig uppdatering eller ett annat spel på samma webbplats (Střelené kachny) kunde radera offlinefilerna. Nu förbereder sig spelet för offline igen varje gång det öppnas med internet och laddar ner saknade illustrationer.",
-  "🔒 Spelet ber telefonen om beständig lagring så att data och offlinefiler inte raderas när utrymmet tar slut."
+  "🎨 Fler nya ikoner i spelet: kapitel, regioner, ockuperad byggnad, använt kort, kan uppgraderas, nog styrka för seger, rutor, riva sönder, kris, handelsvägar, händelser, festligheter, produktionsval, Automa och avsluta spelet.",
+  "😊 Under kampanjen visar nu ett ansikte om nästa runda kostar dig ära (surt) eller inte (glatt)."
  ]
 }
