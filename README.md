@@ -1,4 +1,4 @@
-# 👑 Znovuzrození království v0.17.7
+# 👑 Znovuzrození království v0.18.0
 
 Komiksová legacy karetní hra v jednom HTML souboru. Obnov zchudlé království,
 vylepšuj kreslené karty, lep trvalé pečetě, plň deset kapitol kampaně a vyhraj Válku o korunu.

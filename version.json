@@ -1,39 +1,57 @@
 {
- "version": "0.17.7",
+ "version": "0.18.0",
  "notes": [
-  "🎨 Další nové ikony ve hře: kapitola, oblasti, obsazená budova, použitá karta, lze vylepšit, stačí síla na porážku, políčka, roztrhání, krize, obchodní stezky, události, slavnosti, volba produkce, Automa a vypnutí hry.",
-  "😊 Pod kampaní teď obličej ukáže, jestli tě další kolo bude stát slávu (zamračený), nebo ne (usměvavý)."
+  "🏇 Turnaj (okno Oblasti, u hradu): jednou za kolo 8⚔️ → +3🏆. Přebytečná síla už nepropadá.",
+  "🏗️ Velká stavba (od hradu úrovně 3): jednou za kolo kámen a zlato → +5 slávy dynastie, každá další stavba je dražší.",
+  "⚔️ Volná hra: od 3. věku posílá Automa při útoku 2 nepřátele, od 5. věku 3.",
+  "📊 Export si teď pamatuje i události, které v kole proběhly."
  ],
  "notes_en": [
-  "🎨 More new icons in the game: chapter, regions, occupied building, used card, can be upgraded, enough strength to defeat, boxes, tearing up, crisis, trade routes, events, festivities, production choice, Automa and quitting the game.",
-  "😊 Under the campaign, a face now shows whether the next round will cost you fame (frowning) or not (smiling)."
+  "🏇 Tournament (Regions window, by the castle): once per round 8⚔️ → +3🏆. Spare strength no longer goes to waste.",
+  "🏗️ Great construction (from castle level 3): once per round stone and gold → +5 dynasty glory, each further one costs more.",
+  "⚔️ Free play: from the 3rd age the Automa sends 2 enemies per attack, from the 5th age 3.",
+  "📊 The export now also remembers the events of each round."
  ],
  "notes_de": [
-  "🎨 Weitere neue Symbole im Spiel: Kapitel, Regionen, besetztes Gebäude, benutzte Karte, verbesserbar, genug Stärke zum Sieg, Kästchen, Zerreißen, Krise, Handelswege, Ereignisse, Feste, Produktionswahl, Automa und Spiel beenden.",
-  "😊 Unter der Kampagne zeigt jetzt ein Gesicht, ob dich die nächste Runde Ruhm kostet (grimmig) oder nicht (lächelnd)."
+  "🏇 Turnier (Fenster Regionen, bei der Burg): einmal pro Runde 8⚔️ → +3🏆. Überschüssige Stärke verfällt nicht mehr.",
+  "🏗️ Großbau (ab Burgstufe 3): einmal pro Runde Stein und Gold → +5 Dynastieruhm, jeder weitere wird teurer.",
+  "⚔️ Freies Spiel: ab dem 3. Zeitalter schickt der Automa pro Angriff 2 Feinde, ab dem 5. Zeitalter 3.",
+  "📊 Der Export merkt sich jetzt auch die Ereignisse jeder Runde."
  ],
  "notes_pl": [
-  "🎨 Kolejne nowe ikony w grze: rozdział, krainy, zajęty budynek, użyta karta, można ulepszyć, dość siły na pokonanie, pola, darcie, kryzys, szlaki handlowe, wydarzenia, festyn, wybór produkcji, Automa i wyłączenie gry.",
-  "😊 Pod kampanią buźka pokazuje teraz, czy następna runda będzie cię kosztować sławę (zachmurzona), czy nie (uśmiechnięta)."
+  "🏇 Turniej (okno Krainy, przy zamku): raz na rundę 8⚔️ → +3🏆. Nadmiar siły już nie przepada.",
+  "🏗️ Wielka budowa (od zamku poziomu 3): raz na rundę kamień i złoto → +5 sławy dynastii, każda kolejna jest droższa.",
+  "⚔️ Wolna gra: od 3. epoki Automa wysyła przy ataku 2 wrogów, od 5. epoki 3.",
+  "📊 Eksport zapamiętuje teraz także wydarzenia z każdej rundy."
  ],
  "notes_fr": [
-  "🎨 Encore de nouvelles icônes : chapitre, régions, bâtiment occupé, carte utilisée, améliorable, assez de force pour vaincre, cases, déchirer, crise, routes commerciales, événements, fêtes, choix de production, Automa et quitter le jeu.",
-  "😊 Sous la campagne, un visage montre maintenant si le prochain tour te coûtera de la gloire (renfrogné) ou non (souriant)."
+  "🏇 Tournoi (fenêtre Régions, près du château) : une fois par tour 8⚔️ → +3🏆. La force en trop n'est plus perdue.",
+  "🏗️ Grand chantier (dès le château niveau 3) : une fois par tour pierre et or → +5 gloire de la dynastie, chaque suivant coûte plus cher.",
+  "⚔️ Partie libre : dès le 3e âge, l'Automa envoie 2 ennemis par attaque, dès le 5e âge 3.",
+  "📊 L'export retient maintenant aussi les événements de chaque tour."
  ],
  "notes_es": [
-  "🎨 Más iconos nuevos en el juego: capítulo, regiones, edificio ocupado, carta usada, se puede mejorar, fuerza suficiente para vencer, casillas, romper, crisis, rutas comerciales, eventos, fiestas, elección de producción, Automa y salir del juego.",
-  "😊 Bajo la campaña, una cara muestra ahora si la siguiente ronda te costará fama (enfadada) o no (sonriente)."
+  "🏇 Torneo (ventana Regiones, junto al castillo): una vez por ronda 8⚔️ → +3🏆. La fuerza sobrante ya no se pierde.",
+  "🏗️ Gran obra (desde el castillo de nivel 3): una vez por ronda piedra y oro → +5 de gloria de la dinastía; cada una cuesta más.",
+  "⚔️ Juego libre: desde la 3.ª era la Automa envía 2 enemigos por ataque, desde la 5.ª era 3.",
+  "📊 La exportación ahora también recuerda los eventos de cada ronda."
  ],
  "notes_uk": [
-  "🎨 Ще нові іконки у грі: розділ, краї, зайнята будівля, використана карта, можна покращити, досить сили на перемогу, клітинки, розірвати, криза, торгові шляхи, події, свята, вибір виробництва, Automa та вимкнення гри.",
-  "😊 Під кампанією обличчя тепер показує, чи наступний раунд коштуватиме тобі слави (насуплене), чи ні (усміхнене)."
+  "🏇 Турнір (вікно Краї, біля замку): раз на раунд 8⚔️ → +3🏆. Зайва сила більше не пропадає.",
+  "🏗️ Велике будівництво (від замку 3-го рівня): раз на раунд камінь і золото → +5 слави династії, кожне наступне дорожче.",
+  "⚔️ Вільна гра: з 3-ї доби Автома під час атаки надсилає 2 ворогів, з 5-ї доби 3.",
+  "📊 Експорт тепер пам'ятає й події кожного раунду."
  ],
  "notes_hu": [
-  "🎨 Újabb ikonok a játékban: fejezet, vidékek, elfoglalt épület, használt kártya, fejleszthető, elég erő a győzelemhez, mezők, széttépés, válság, kereskedelmi utak, események, ünnepségek, termelés választása, Automa és kilépés.",
-  "😊 A hadjárat alatt egy arc mutatja, hogy a következő kör hírnévbe kerül-e (morcos) vagy sem (mosolygó)."
+  "🏇 Lovagi torna (Vidékek ablak, a várnál): körönként egyszer 8⚔️ → +3🏆. A felesleges erő már nem vész el.",
+  "🏗️ Nagy építkezés (3-as szintű vártól): körönként egyszer kő és arany → +5 dinasztia-dicsőség, minden további drágább.",
+  "⚔️ Szabad játék: a 3. kortól az Automa támadásonként 2 ellenséget küld, az 5. kortól 3-at.",
+  "📊 Az export mostantól a körök eseményeit is megjegyzi."
  ],
  "notes_sv": [
-  "🎨 Fler nya ikoner i spelet: kapitel, regioner, ockuperad byggnad, använt kort, kan uppgraderas, nog styrka för seger, rutor, riva sönder, kris, handelsvägar, händelser, festligheter, produktionsval, Automa och avsluta spelet.",
-  "😊 Under kampanjen visar nu ett ansikte om nästa runda kostar dig ära (surt) eller inte (glatt)."
+  "🏇 Tornerspel (fönstret Regioner, vid slottet): en gång per runda 8⚔️ → +3🏆. Överbliven styrka går inte längre förlorad.",
+  "🏗️ Storbygge (från slott nivå 3): en gång per runda sten och guld → +5 dynastiära, varje nästa blir dyrare.",
+  "⚔️ Fritt spel: från 3:e eran skickar Automan 2 fiender per anfall, från 5:e eran 3.",
+  "📊 Exporten minns nu också händelserna i varje runda."
  ]
 }
