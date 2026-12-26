@@ -1,30 +1,30 @@
 {
- "version": "0.18.5",
+ "version": "0.18.6",
  "notes": [
-  "🛡️ Ochranná pečeť je teď vidět přímo na kartě – modrá pečeť se štítem pod červenou."
+  "🗺️ Na mapě království jsou místo visaček nakreslené stejné voskové pečeti jako na kartách – červená pečeť a pod ní modrá ochranná."
  ],
  "notes_en": [
-  "🛡️ The protective seal is now visible right on the card – a blue seal with a shield below the red one."
+  "🗺️ On the kingdom map, the tags are replaced by the same wax seals as on the cards – a red seal and below it the blue protective one."
  ],
  "notes_de": [
-  "🛡️ Das Schutzsiegel ist jetzt direkt auf der Karte zu sehen – ein blaues Siegel mit Schild unter dem roten."
+  "🗺️ Auf der Königreichskarte sind statt der Anhänger dieselben Wachssiegel wie auf den Karten gezeichnet – ein rotes Siegel und darunter das blaue Schutzsiegel."
  ],
  "notes_pl": [
-  "🛡️ Pieczęć ochronna jest teraz widoczna prosto na karcie – niebieska pieczęć z tarczą pod czerwoną."
+  "🗺️ Na mapie królestwa zamiast metek są narysowane te same woskowe pieczęcie co na kartach – czerwona pieczęć, a pod nią niebieska ochronna."
  ],
  "notes_fr": [
-  "🛡️ Le sceau protecteur est maintenant visible sur la carte – un sceau bleu avec un bouclier sous le rouge."
+  "🗺️ Sur la carte du royaume, les étiquettes sont remplacées par les mêmes sceaux de cire que sur les cartes – un sceau rouge et, dessous, le bleu protecteur."
  ],
  "notes_es": [
-  "🛡️ El sello protector ahora se ve en la carta: un sello azul con escudo bajo el rojo."
+  "🗺️ En el mapa del reino, las etiquetas se sustituyen por los mismos sellos de cera que en las cartas: un sello rojo y debajo el azul protector."
  ],
  "notes_uk": [
-  "🛡️ Захисну печатку тепер видно прямо на карті – синя печатка зі щитом під червоною."
+  "🗺️ На мапі королівства замість бирок намальовані ті самі воскові печатки, що й на картах – червона печатка, а під нею синя захисна."
  ],
  "notes_hu": [
-  "🛡️ A védőpecsét most közvetlenül a kártyán látszik – kék pecsét pajzzsal a piros alatt."
+  "🗺️ A királyság térképén a címkék helyett ugyanazok a viaszpecsétek látszanak, mint a kártyákon – piros pecsét, alatta a kék védőpecsét."
  ],
  "notes_sv": [
-  "🛡️ Skyddssigillet syns nu direkt på kortet – ett blått sigill med sköld under det röda."
+  "🗺️ På rikets karta ersätts etiketterna av samma vaxsigill som på korten – ett rött sigill och under det det blå skyddssigillet."
  ]
 }
