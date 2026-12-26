@@ -1,48 +1,48 @@
 {
- "version": "0.18.2",
+ "version": "0.18.3",
  "notes": [
-  "📉 Volná hra: každý nezaplacený zlaťák údržby stojí 1🏆. Úpadek teď bolí – vyplatí se království včas zmenšit (✂️ roztrhat slabé budovy).",
-  "🔨 Obnova (od hradu úrovně 2): budova, která zchátrala, jde v detailu karty obnovit za polovinu ceny vylepšení, jednou za kolo. Ve volné hře se to týká i budov, které zchátraly už dřív.",
-  "🐞 Opraveno: po znovuotevření hry se zapomínalo, že Turnaj a Velká stavba už v kole proběhly, a cena Velké stavby se vracela na začátek."
+  "🛡️ Ochranná pečeť: na budovu, která už pečeť má, můžeš nalepit další jako ochranu. Až by budova příště zchátrala nebo se zřítila, spotřebuje se pečeť a budova zůstane celá.",
+  "🔨 Obnovu zchátralé budovy můžeš zaplatit i jednou pečetí místo surovin.",
+  "👑 Pečeť koruně (okno Oblasti, u hradu): 1🏷️ → +4 slávy dynastie, kolikrát chceš."
  ],
  "notes_en": [
-  "📉 Free play: every unpaid gold of upkeep costs 1🏆. Decline hurts now – it pays to shrink the kingdom in time (✂️ tear up weak buildings).",
-  "🔨 Restoration (from castle level 2): a building that decayed can be restored in the card detail for half the upgrade price, once per round. In free play this also covers buildings that decayed earlier.",
-  "🐞 Fixed: after reopening the game it forgot that the Tournament and Great construction had already happened this round, and the Great construction price reset."
+  "🛡️ Protective seal: put another seal on a building that already has one. The next time the building would decay or collapse, the seal is used up and the building stays intact.",
+  "🔨 You can pay for restoring a decayed building with one seal instead of resources.",
+  "👑 Seal to the crown (Regions window, by the castle): 1🏷️ → +4 dynasty glory, as often as you like."
  ],
  "notes_de": [
-  "📉 Freies Spiel: Jede unbezahlte Goldmünze Unterhalt kostet 1🏆. Verfall tut jetzt weh – verkleinere dein Reich rechtzeitig (✂️ schwache Gebäude zerreißen).",
-  "🔨 Wiederherstellung (ab Burgstufe 2): Ein verfallenes Gebäude lässt sich im Kartendetail zum halben Verbesserungspreis wiederherstellen, einmal pro Runde. Im freien Spiel gilt das auch für früher verfallene Gebäude.",
-  "🐞 Behoben: Nach dem erneuten Öffnen vergaß das Spiel, dass Turnier und Großbau in dieser Runde schon stattfanden, und der Preis des Großbaus wurde zurückgesetzt."
+  "🛡️ Schutzsiegel: Bring auf einem Gebäude, das schon ein Siegel hat, ein weiteres als Schutz an. Würde das Gebäude das nächste Mal verfallen oder einstürzen, wird das Siegel verbraucht und das Gebäude bleibt heil.",
+  "🔨 Die Wiederherstellung eines verfallenen Gebäudes kannst du auch mit einem Siegel statt mit Rohstoffen bezahlen.",
+  "👑 Siegel für die Krone (Fenster Regionen, bei der Burg): 1🏷️ → +4 Dynastieruhm, so oft du willst."
  ],
  "notes_pl": [
-  "📉 Wolna gra: każda niezapłacona moneta utrzymania kosztuje 1🏆. Upadek teraz boli – opłaca się w porę zmniejszyć królestwo (✂️ podrzyj słabe budynki).",
-  "🔨 Odnowa (od zamku poziomu 2): zniszczony budynek odnowisz w szczegółach karty za pół ceny ulepszenia, raz na rundę. W wolnej grze dotyczy to też budynków zniszczonych wcześniej.",
-  "🐞 Naprawiono: po ponownym otwarciu gra zapominała, że Turniej i Wielka budowa już w tej rundzie były, a cena Wielkiej budowy wracała do początku."
+  "🛡️ Pieczęć ochronna: na budynek, który ma już pieczęć, naklej kolejną jako ochronę. Gdy budynek następnym razem miałby się zniszczyć lub zawalić, zużyje się pieczęć, a budynek zostanie cały.",
+  "🔨 Odnowę zniszczonego budynku możesz opłacić też jedną pieczęcią zamiast surowców.",
+  "👑 Pieczęć dla korony (okno Krainy, przy zamku): 1🏷️ → +4 sławy dynastii, ile razy chcesz."
  ],
  "notes_fr": [
-  "📉 Partie libre : chaque or d'entretien impayé coûte 1🏆. Le déclin fait mal – réduis ton royaume à temps (✂️ déchire les bâtiments faibles).",
-  "🔨 Restauration (dès le château niveau 2) : un bâtiment délabré se restaure dans le détail de la carte pour moitié prix de l'amélioration, une fois par tour. En partie libre, cela vaut aussi pour les bâtiments délabrés auparavant.",
-  "🐞 Corrigé : après réouverture, le jeu oubliait que le Tournoi et le Grand chantier avaient déjà eu lieu ce tour-ci, et le prix du Grand chantier repartait du début."
+  "🛡️ Sceau protecteur : appose un autre sceau sur un bâtiment qui en a déjà un. La prochaine fois qu'il devrait se délabrer ou s'effondrer, le sceau est consommé et le bâtiment reste intact.",
+  "🔨 Tu peux payer la restauration d'un bâtiment délabré avec un sceau au lieu de ressources.",
+  "👑 Sceau à la couronne (fenêtre Régions, près du château) : 1🏷️ → +4 gloire de la dynastie, autant de fois que tu veux."
  ],
  "notes_es": [
-  "📉 Juego libre: cada oro de mantenimiento sin pagar cuesta 1🏆. La decadencia ahora duele: conviene reducir el reino a tiempo (✂️ rompe edificios débiles).",
-  "🔨 Restauración (desde el castillo de nivel 2): un edificio deteriorado se restaura en el detalle de la carta a mitad del precio de mejora, una vez por ronda. En juego libre también vale para edificios deteriorados antes.",
-  "🐞 Arreglado: al volver a abrir el juego se olvidaba de que el Torneo y la Gran obra ya se habían hecho en la ronda, y el precio de la Gran obra volvía al inicio."
+  "🛡️ Sello protector: pon otro sello en un edificio que ya tiene uno. La próxima vez que fuera a deteriorarse o derrumbarse, se gasta el sello y el edificio queda intacto.",
+  "🔨 Puedes pagar la restauración de un edificio deteriorado con un sello en lugar de recursos.",
+  "👑 Sello para la corona (ventana Regiones, junto al castillo): 1🏷️ → +4 de gloria de la dinastía, cuantas veces quieras."
  ],
  "notes_uk": [
-  "📉 Вільна гра: кожна несплачена монета утримання коштує 1🏆. Занепад тепер болить – варто вчасно зменшити королівство (✂️ розірвати слабкі будівлі).",
-  "🔨 Відновлення (від замку 2-го рівня): занедбану будівлю можна відновити в деталях карти за пів ціни покращення, раз на раунд. У вільній грі це стосується й будівель, що занепали раніше.",
-  "🐞 Виправлено: після повторного відкриття гра забувала, що Турнір і Велике будівництво в раунді вже були, а ціна Великого будівництва скидалася."
+  "🛡️ Захисна печатка: на будівлю, що вже має печатку, наліпи ще одну як захист. Коли будівля наступного разу мала б занепасти чи зруйнуватися, печатка витратиться, а будівля залишиться цілою.",
+  "🔨 Відновлення занедбаної будівлі можна оплатити й однією печаткою замість ресурсів.",
+  "👑 Печатка короні (вікно Краї, біля замку): 1🏷️ → +4 слави династії, скільки завгодно."
  ],
  "notes_hu": [
-  "📉 Szabad játék: minden kifizetetlen fenntartási arany 1🏆-ba kerül. A hanyatlás most fáj – érdemes időben kisebbíteni a királyságot (✂️ tépd szét a gyenge épületeket).",
-  "🔨 Helyreállítás (2-es szintű vártól): a leromlott épület a kártya részleteiben a fejlesztési ár feléért helyreállítható, körönként egyszer. Szabad játékban ez a korábban leromlott épületekre is vonatkozik.",
-  "🐞 Javítva: újranyitás után a játék elfelejtette, hogy a Lovagi torna és a Nagy építkezés már lezajlott a körben, és a Nagy építkezés ára visszaállt."
+  "🛡️ Védőpecsét: egy már lepecsételt épületre ragassz még egyet védelemként. Amikor legközelebb leromlana vagy összeomlana, a pecsét elhasználódik, és az épület ép marad.",
+  "🔨 A leromlott épület helyreállítását egy pecséttel is kifizetheted nyersanyag helyett.",
+  "👑 Pecsét a koronának (Vidékek ablak, a várnál): 1🏷️ → +4 dinasztia-dicsőség, ahányszor akarod."
  ],
  "notes_sv": [
-  "📉 Fritt spel: varje obetalt guld i underhåll kostar 1🏆. Förfallet svider nu – det lönar sig att krympa riket i tid (✂️ riv sönder svaga byggnader).",
-  "🔨 Återställning (från slott nivå 2): en förfallen byggnad kan återställas i kortets detaljer för halva uppgraderingspriset, en gång per runda. I fritt spel gäller det även byggnader som förföll tidigare.",
-  "🐞 Fixat: efter att spelet öppnats igen glömdes att Tornerspel och Storbygge redan skett i rundan, och Storbyggets pris nollställdes."
+  "🛡️ Skyddssigill: fäst ytterligare ett sigill på en byggnad som redan har ett. Nästa gång den skulle förfalla eller rasa förbrukas sigillet och byggnaden förblir hel.",
+  "🔨 Återställning av en förfallen byggnad kan du också betala med ett sigill i stället för råvaror.",
+  "👑 Sigill åt kronan (fönstret Regioner, vid slottet): 1🏷️ → +4 dynastiära, hur många gånger du vill."
  ]
 }
