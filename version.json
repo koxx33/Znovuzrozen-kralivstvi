@@ -1,48 +1,30 @@
 {
- "version": "0.18.3",
+ "version": "0.18.4",
  "notes": [
-  "🛡️ Ochranná pečeť: na budovu, která už pečeť má, můžeš nalepit další jako ochranu. Až by budova příště zchátrala nebo se zřítila, spotřebuje se pečeť a budova zůstane celá.",
-  "🔨 Obnovu zchátralé budovy můžeš zaplatit i jednou pečetí místo surovin.",
-  "👑 Pečeť koruně (okno Oblasti, u hradu): 1🏷️ → +4 slávy dynastie, kolikrát chceš."
+  "📜 Splněná kapitola se v kampani dokončí sama – už ji nemusíš odklikávat. Odměna a nové karty přijdou hned, jak splníš všechny podmínky."
  ],
  "notes_en": [
-  "🛡️ Protective seal: put another seal on a building that already has one. The next time the building would decay or collapse, the seal is used up and the building stays intact.",
-  "🔨 You can pay for restoring a decayed building with one seal instead of resources.",
-  "👑 Seal to the crown (Regions window, by the castle): 1🏷️ → +4 dynasty glory, as often as you like."
+  "📜 A completed chapter in the campaign now finishes by itself – no need to tap it. The reward and new cards arrive as soon as you meet all the goals."
  ],
  "notes_de": [
-  "🛡️ Schutzsiegel: Bring auf einem Gebäude, das schon ein Siegel hat, ein weiteres als Schutz an. Würde das Gebäude das nächste Mal verfallen oder einstürzen, wird das Siegel verbraucht und das Gebäude bleibt heil.",
-  "🔨 Die Wiederherstellung eines verfallenen Gebäudes kannst du auch mit einem Siegel statt mit Rohstoffen bezahlen.",
-  "👑 Siegel für die Krone (Fenster Regionen, bei der Burg): 1🏷️ → +4 Dynastieruhm, so oft du willst."
+  "📜 Ein erfülltes Kapitel wird in der Kampagne jetzt automatisch abgeschlossen – kein Antippen mehr nötig. Belohnung und neue Karten kommen, sobald alle Ziele erfüllt sind."
  ],
  "notes_pl": [
-  "🛡️ Pieczęć ochronna: na budynek, który ma już pieczęć, naklej kolejną jako ochronę. Gdy budynek następnym razem miałby się zniszczyć lub zawalić, zużyje się pieczęć, a budynek zostanie cały.",
-  "🔨 Odnowę zniszczonego budynku możesz opłacić też jedną pieczęcią zamiast surowców.",
-  "👑 Pieczęć dla korony (okno Krainy, przy zamku): 1🏷️ → +4 sławy dynastii, ile razy chcesz."
+  "📜 Wykonany rozdział w kampanii kończy się teraz sam – nie trzeba go już klikać. Nagroda i nowe karty przychodzą od razu po spełnieniu wszystkich warunków."
  ],
  "notes_fr": [
-  "🛡️ Sceau protecteur : appose un autre sceau sur un bâtiment qui en a déjà un. La prochaine fois qu'il devrait se délabrer ou s'effondrer, le sceau est consommé et le bâtiment reste intact.",
-  "🔨 Tu peux payer la restauration d'un bâtiment délabré avec un sceau au lieu de ressources.",
-  "👑 Sceau à la couronne (fenêtre Régions, près du château) : 1🏷️ → +4 gloire de la dynastie, autant de fois que tu veux."
+  "📜 Un chapitre accompli dans la campagne se termine maintenant tout seul – plus besoin de le valider. La récompense et les nouvelles cartes arrivent dès que tous les objectifs sont remplis."
  ],
  "notes_es": [
-  "🛡️ Sello protector: pon otro sello en un edificio que ya tiene uno. La próxima vez que fuera a deteriorarse o derrumbarse, se gasta el sello y el edificio queda intacto.",
-  "🔨 Puedes pagar la restauración de un edificio deteriorado con un sello en lugar de recursos.",
-  "👑 Sello para la corona (ventana Regiones, junto al castillo): 1🏷️ → +4 de gloria de la dinastía, cuantas veces quieras."
+  "📜 Un capítulo cumplido en la campaña ahora se completa solo: ya no hace falta pulsarlo. La recompensa y las cartas nuevas llegan en cuanto cumples todos los objetivos."
  ],
  "notes_uk": [
-  "🛡️ Захисна печатка: на будівлю, що вже має печатку, наліпи ще одну як захист. Коли будівля наступного разу мала б занепасти чи зруйнуватися, печатка витратиться, а будівля залишиться цілою.",
-  "🔨 Відновлення занедбаної будівлі можна оплатити й однією печаткою замість ресурсів.",
-  "👑 Печатка короні (вікно Краї, біля замку): 1🏷️ → +4 слави династії, скільки завгодно."
+  "📜 Виконаний розділ у кампанії тепер завершується сам – не треба його натискати. Нагорода й нові карти приходять, щойно виконаєш усі умови."
  ],
  "notes_hu": [
-  "🛡️ Védőpecsét: egy már lepecsételt épületre ragassz még egyet védelemként. Amikor legközelebb leromlana vagy összeomlana, a pecsét elhasználódik, és az épület ép marad.",
-  "🔨 A leromlott épület helyreállítását egy pecséttel is kifizetheted nyersanyag helyett.",
-  "👑 Pecsét a koronának (Vidékek ablak, a várnál): 1🏷️ → +4 dinasztia-dicsőség, ahányszor akarod."
+  "📜 A teljesített fejezet a hadjáratban most magától lezárul – nem kell rákattintani. A jutalom és az új kártyák azonnal megérkeznek, amint minden feltétel teljesül."
  ],
  "notes_sv": [
-  "🛡️ Skyddssigill: fäst ytterligare ett sigill på en byggnad som redan har ett. Nästa gång den skulle förfalla eller rasa förbrukas sigillet och byggnaden förblir hel.",
-  "🔨 Återställning av en förfallen byggnad kan du också betala med ett sigill i stället för råvaror.",
-  "👑 Sigill åt kronan (fönstret Regioner, vid slottet): 1🏷️ → +4 dynastiära, hur många gånger du vill."
+  "📜 Ett uppfyllt kapitel i kampanjen avslutas nu av sig självt – du behöver inte trycka. Belöningen och nya kort kommer så fort alla mål är uppfyllda."
  ]
 }
