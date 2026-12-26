@@ -1,48 +1,48 @@
 {
- "version": "0.18.1",
+ "version": "0.18.2",
  "notes": [
-  "🐞 Opraveno: Automa při přesile posílala pořád stejného nepřítele (třeba 3× Uzurpátora). Teď jsou to různí nepřátelé.",
-  "🧱 Robota: když na údržbu nestačí zlato ani žold, doplatí zbytek kámen a dřevo (2🪨 nebo 2🪵 = 1🪙).",
-  "🏗️ Velká stavba se teď platí jen kamenem (15🪨, každá další o 3🪨 víc), zlato zůstane na údržbu."
+  "📉 Volná hra: každý nezaplacený zlaťák údržby stojí 1🏆. Úpadek teď bolí – vyplatí se království včas zmenšit (✂️ roztrhat slabé budovy).",
+  "🔨 Obnova (od hradu úrovně 2): budova, která zchátrala, jde v detailu karty obnovit za polovinu ceny vylepšení, jednou za kolo. Ve volné hře se to týká i budov, které zchátraly už dřív.",
+  "🐞 Opraveno: po znovuotevření hry se zapomínalo, že Turnaj a Velká stavba už v kole proběhly, a cena Velké stavby se vracela na začátek."
  ],
  "notes_en": [
-  "🐞 Fixed: in force, the Automa kept sending the same enemy (e.g. 3× Usurper). Now they are different enemies.",
-  "🧱 Labour: when gold and soldiers' pay don't cover upkeep, stone and wood pay the rest (2🪨 or 2🪵 = 1🪙).",
-  "🏗️ Great construction now costs only stone (15🪨, each next one 3🪨 more), gold stays for upkeep."
+  "📉 Free play: every unpaid gold of upkeep costs 1🏆. Decline hurts now – it pays to shrink the kingdom in time (✂️ tear up weak buildings).",
+  "🔨 Restoration (from castle level 2): a building that decayed can be restored in the card detail for half the upgrade price, once per round. In free play this also covers buildings that decayed earlier.",
+  "🐞 Fixed: after reopening the game it forgot that the Tournament and Great construction had already happened this round, and the Great construction price reset."
  ],
  "notes_de": [
-  "🐞 Behoben: Bei Übermacht schickte der Automa immer denselben Feind (z. B. 3× Usurpator). Jetzt sind es verschiedene Feinde.",
-  "🧱 Frondienst: Reichen Gold und Sold nicht für den Unterhalt, zahlen Stein und Holz den Rest (2🪨 oder 2🪵 = 1🪙).",
-  "🏗️ Der Großbau kostet jetzt nur Stein (15🪨, jeder weitere 3🪨 mehr), Gold bleibt für den Unterhalt."
+  "📉 Freies Spiel: Jede unbezahlte Goldmünze Unterhalt kostet 1🏆. Verfall tut jetzt weh – verkleinere dein Reich rechtzeitig (✂️ schwache Gebäude zerreißen).",
+  "🔨 Wiederherstellung (ab Burgstufe 2): Ein verfallenes Gebäude lässt sich im Kartendetail zum halben Verbesserungspreis wiederherstellen, einmal pro Runde. Im freien Spiel gilt das auch für früher verfallene Gebäude.",
+  "🐞 Behoben: Nach dem erneuten Öffnen vergaß das Spiel, dass Turnier und Großbau in dieser Runde schon stattfanden, und der Preis des Großbaus wurde zurückgesetzt."
  ],
  "notes_pl": [
-  "🐞 Naprawiono: przy przewadze Automa wysyłała ciągle tego samego wroga (np. 3× Uzurpatora). Teraz to różni wrogowie.",
-  "🧱 Pańszczyzna: gdy na utrzymanie nie wystarczy złoto ani żołd, resztę dopłacą kamień i drewno (2🪨 lub 2🪵 = 1🪙).",
-  "🏗️ Wielka budowa kosztuje teraz tylko kamień (15🪨, każda kolejna o 3🪨 więcej), złoto zostaje na utrzymanie."
+  "📉 Wolna gra: każda niezapłacona moneta utrzymania kosztuje 1🏆. Upadek teraz boli – opłaca się w porę zmniejszyć królestwo (✂️ podrzyj słabe budynki).",
+  "🔨 Odnowa (od zamku poziomu 2): zniszczony budynek odnowisz w szczegółach karty za pół ceny ulepszenia, raz na rundę. W wolnej grze dotyczy to też budynków zniszczonych wcześniej.",
+  "🐞 Naprawiono: po ponownym otwarciu gra zapominała, że Turniej i Wielka budowa już w tej rundzie były, a cena Wielkiej budowy wracała do początku."
  ],
  "notes_fr": [
-  "🐞 Corrigé : en force, l'Automa envoyait toujours le même ennemi (p. ex. 3× Usurpateur). Ce sont maintenant des ennemis différents.",
-  "🧱 Corvée : quand l'or et la solde ne suffisent pas pour l'entretien, la pierre et le bois paient le reste (2🪨 ou 2🪵 = 1🪙).",
-  "🏗️ Le grand chantier ne coûte plus que de la pierre (15🪨, chaque suivant 3🪨 de plus), l'or reste pour l'entretien."
+  "📉 Partie libre : chaque or d'entretien impayé coûte 1🏆. Le déclin fait mal – réduis ton royaume à temps (✂️ déchire les bâtiments faibles).",
+  "🔨 Restauration (dès le château niveau 2) : un bâtiment délabré se restaure dans le détail de la carte pour moitié prix de l'amélioration, une fois par tour. En partie libre, cela vaut aussi pour les bâtiments délabrés auparavant.",
+  "🐞 Corrigé : après réouverture, le jeu oubliait que le Tournoi et le Grand chantier avaient déjà eu lieu ce tour-ci, et le prix du Grand chantier repartait du début."
  ],
  "notes_es": [
-  "🐞 Arreglado: en masa, la Automa enviaba siempre el mismo enemigo (p. ej. 3× Usurpador). Ahora son enemigos distintos.",
-  "🧱 Prestación: si el oro y la soldada no cubren el mantenimiento, la piedra y la madera pagan el resto (2🪨 o 2🪵 = 1🪙).",
-  "🏗️ La gran obra ahora solo cuesta piedra (15🪨, cada una 3🪨 más); el oro queda para el mantenimiento."
+  "📉 Juego libre: cada oro de mantenimiento sin pagar cuesta 1🏆. La decadencia ahora duele: conviene reducir el reino a tiempo (✂️ rompe edificios débiles).",
+  "🔨 Restauración (desde el castillo de nivel 2): un edificio deteriorado se restaura en el detalle de la carta a mitad del precio de mejora, una vez por ronda. En juego libre también vale para edificios deteriorados antes.",
+  "🐞 Arreglado: al volver a abrir el juego se olvidaba de que el Torneo y la Gran obra ya se habían hecho en la ronda, y el precio de la Gran obra volvía al inicio."
  ],
  "notes_uk": [
-  "🐞 Виправлено: при перевазі Автома надсилала того самого ворога (напр. 3× Узурпатора). Тепер це різні вороги.",
-  "🧱 Панщина: коли на утримання не вистачає золота й платні, решту доплатять камінь і дерево (2🪨 або 2🪵 = 1🪙).",
-  "🏗️ Велике будівництво тепер коштує лише камінь (15🪨, кожне наступне на 3🪨 більше), золото лишається на утримання."
+  "📉 Вільна гра: кожна несплачена монета утримання коштує 1🏆. Занепад тепер болить – варто вчасно зменшити королівство (✂️ розірвати слабкі будівлі).",
+  "🔨 Відновлення (від замку 2-го рівня): занедбану будівлю можна відновити в деталях карти за пів ціни покращення, раз на раунд. У вільній грі це стосується й будівель, що занепали раніше.",
+  "🐞 Виправлено: після повторного відкриття гра забувала, що Турнір і Велике будівництво в раунді вже були, а ціна Великого будівництва скидалася."
  ],
  "notes_hu": [
-  "🐞 Javítva: túlerőnél az Automa mindig ugyanazt az ellenséget küldte (pl. 3× Bitorlót). Most különböző ellenségek jönnek.",
-  "🧱 Robot: ha a fenntartásra nem elég az arany és a zsold, a maradékot kő és fa fizeti (2🪨 vagy 2🪵 = 1🪙).",
-  "🏗️ A nagy építkezés most csak kőbe kerül (15🪨, minden további 3🪨-gal több), az arany a fenntartásra marad."
+  "📉 Szabad játék: minden kifizetetlen fenntartási arany 1🏆-ba kerül. A hanyatlás most fáj – érdemes időben kisebbíteni a királyságot (✂️ tépd szét a gyenge épületeket).",
+  "🔨 Helyreállítás (2-es szintű vártól): a leromlott épület a kártya részleteiben a fejlesztési ár feléért helyreállítható, körönként egyszer. Szabad játékban ez a korábban leromlott épületekre is vonatkozik.",
+  "🐞 Javítva: újranyitás után a játék elfelejtette, hogy a Lovagi torna és a Nagy építkezés már lezajlott a körben, és a Nagy építkezés ára visszaállt."
  ],
  "notes_sv": [
-  "🐞 Fixat: vid övermakt skickade Automan hela tiden samma fiende (t.ex. 3× Usurpator). Nu är det olika fiender.",
-  "🧱 Dagsverke: när guld och sold inte räcker till underhållet betalar sten och trä resten (2🪨 eller 2🪵 = 1🪙).",
-  "🏗️ Storbygget kostar nu bara sten (15🪨, varje nästa 3🪨 mer), guldet går till underhållet."
+  "📉 Fritt spel: varje obetalt guld i underhåll kostar 1🏆. Förfallet svider nu – det lönar sig att krympa riket i tid (✂️ riv sönder svaga byggnader).",
+  "🔨 Återställning (från slott nivå 2): en förfallen byggnad kan återställas i kortets detaljer för halva uppgraderingspriset, en gång per runda. I fritt spel gäller det även byggnader som förföll tidigare.",
+  "🐞 Fixat: efter att spelet öppnats igen glömdes att Tornerspel och Storbygge redan skett i rundan, och Storbyggets pris nollställdes."
  ]
 }
